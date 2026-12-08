@@ -1,0 +1,766 @@
+order_id,order_date,customer_id,product_name,product_category,quantity_sold,unit_price,total_sales,region,payment_method,order_status
+ORD-10725,2026-09-03,CUST-1193,Water-Resistant Laptop Backpack,Apparel & Accessories,3,64.99,194.97,North,Credit Card,Cancelled
+ORD-10569,2026-09-08,CUST-1057,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,East,Debit Card,Completed
+ORD-10339,2026-10-12,CUST-1201,Wireless Noise-Canceling Headphones,Electronics,3,129.99,389.97,East,Credit Card,Completed
+ORD-10708,2026-10-03,CUST-1031,Mechanical Keyboard,Electronics,1,89.00,89.00,North,Cash on Delivery,Completed
+ORD-10390,2026-13-45,CUST-1176,27-Inch IPS Monitor,Electronics,1,249.00,249.00,North,Cash on Delivery,Returned
+ORD-10500,2026-09-15,CUST-1040,Water-Resistant Laptop Backpack,Apparel & Accessories,3,64.99,194.97,East,Net Banking,Completed
+ORD-10478,2026-11-20,CUST-1267,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,South,Debit Card,Completed
+ORD-10232,2026-09-20,CUST-1272,USB-C Multiport Hub,Electronics,1,39.50,39.50,South,UPI,Completed
+ORD-10393,2026-09-24,CUST-1122,27-Inch IPS Monitor,Electronics,2,249.00,498.00,West,Credit Card,Completed
+ORD-10427,2026-08-29,CUST-1100,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,South,Net Banking,Completed
+ORD-10037,2026-10-15,CUST-1140,USB-C Multiport Hub,Electronics,2,39.50,79.00,North,UPI,Completed
+ORD-10307,2026-09-14,CUST-1222,Smart LED Desk Lamp,Home & Kitchen,3,32.00,96.00,South,Debit Card,Completed
+ORD-10178,2026-09-09,CUST-1020,27-Inch IPS Monitor,Electronics,2,249.00,498.00,North,UPI,Completed
+ORD-10747,2026-10-21,CUST-1035,Adjustable Laptop Stand,Office Supplies,1,29.99,29.99,South,Debit Card,Completed
+ORD-10004,2026-10-24,CUST-1175,USB-C Multiport Hub,Electronics,4,39.50,158.00,South,Credit Card,Completed
+ORD-10687,2026-09-23,CUST-1280,Ergonomic Mesh Office Chair,Office Supplies,5,219.00,1095.00,East,UPI,Completed
+ORD-10026,2026-11-08,CUST-1039,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,East,Debit Card,Completed
+ORD-10350,2026-09-21,CUST-1053,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,South,Credit Card,Completed
+ORD-10216,2026-10-29,CUST-1188,Wireless Noise-Canceling Headphones,Electronics,2,129.99,,North,Debit Card,Completed
+ORD-10748,2026-10-27,CUST-1108,Merino Wool Crewneck Sweater,Apparel & Accessories,1,78.00,78.00,West,Debit Card,Completed
+ORD-10624,2026-10-27,CUST-1164,Smart Fitness Tracker Band,Fitness & Outdoors,5,74.99,374.95,South,UPI,Completed
+ORD-10499,2026-10-10,CUST-1056,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,North,Net Banking,Cancelled
+ORD-10409,2026-10-21,CUST-1097,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,East,Net Banking,Completed
+ORD-10153,2026-11-14,CUST-1161,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,East,Credit Card,Completed
+ORD-10378,2026-11-27,CUST-1253,Adjustable Laptop Stand,Office Supplies,1,29.99,29.99,North,Credit Card,Completed
+ORD-10357,2026-10-20,CUST-1005,Insulated Stainless Water Bottle,Fitness & Outdoors,2,26.50,53.00,South,UPI,Completed
+ORD-10001,2026-10-21,CUST-1013,Merino Wool Crewneck Sweater,Apparel & Accessories,1,78.00,78.00,East,UPI,Cancelled
+ORD-10591,2026-09-17,CUST-1266,Portable SSD 1TB,Electronics,1,99.99,99.99,South,Credit Card,Completed
+ORD-10048,2026-10-12,CUST-1198,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,East,Credit Card,Cancelled
+ORD-10399,2026-10-10,CUST-1121,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,West,Credit Card,Completed
+ORD-10477,2026-08-25,CUST-1155,Smart LED Desk Lamp,Home & Kitchen,2,32.00,64.00,North,UPI,Completed
+ORD-10164,2026-10-19,CUST-1187,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,East,UPI,Completed
+ORD-10202,2026-10-26,CUST-1246,Standing Desk Converter,Office Supplies,-2,159.00,-318.00,North,Cash on Delivery,Completed
+ORD-10038,2026-10-11,CUST-1027,27-Inch IPS Monitor,Electronics,3,249.00,747.00,North,Credit Card,Completed
+ORD-10574,2026-10-07,CUST-1018,Portable SSD 1TB,Electronics,2,99.99,199.98,South,Cash on Delivery,Completed
+ORD-10734,2026-10-02,CUST-1113,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,West,Credit Card,Cancelled
+ORD-10517,2026-10-06,CUST-1077,Adjustable Laptop Stand,Office Supplies,1,29.99,29.99,East,Credit Card,Completed
+ORD-10490,2026-09-18,CUST-1201,Polarized Sunglasses,Apparel & Accessories,5,49.50,247.50,North,UPI,Cancelled
+ORD-10193,2026-08-26,CUST-1208,HEPA Air Purifier,Home & Kitchen,4,139.00,556.00,North,UPI,Completed
+ORD-10274,2026-09-23,CUST-1147,Portable SSD 1TB,Electronics,2,99.99,199.98,West,Cash on Delivery,Completed
+ORD-10521,2026-11-07,CUST-1146,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,North,UPI,Completed
+ORD-10442,2026-10-11,CUST-1047,Water-Resistant Laptop Backpack,Apparel & Accessories,2,64.99,129.98,North,Credit Card,Completed
+ORD-10482,2026-11-03,CUST-1192,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,North,Net Banking,Completed
+ORD-10333,2026-09-29,CUST-1062,Smart Fitness Tracker Band,Fitness & Outdoors,2,74.99,149.98,South,Credit Card,Completed
+ORD-10032,2026-08-22,CUST-1042,Smart LED Desk Lamp,Home & Kitchen,2,32.00,64.00,South,Credit Card,Completed
+ORD-10210,2026-10-10,CUST-1105,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,East,UPI,Completed
+ORD-10096,2026-10-17,CUST-1252,Smart Fitness Tracker Band,Fitness & Outdoors,1,74.99,74.99,South,UPI,completed
+ORD-10322,2026-09-23,CUST-1264,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,East,Debit Card,Completed
+ORD-10002,2026-09-01,CUST-1217,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,South,Credit Card,Completed
+ORD-10133,2026-09-09,CUST-1002,USB-C Multiport Hub,Electronics,5,39.50,197.50,South,UPI,Completed
+ORD-10115,2026-11-11,CUST-1280,27-Inch IPS Monitor,Electronics,4,249.00,996.00,West,Credit Card,Returned
+ORD-10537,2026-10-31,CUST-1113,Adjustable Laptop Stand,Office Supplies,3,29.99,89.97,South,Credit Card,Completed
+ORD-10564,2026-10-05,CUST-1080,Stainless Steel Electric Kettle,Home & Kitchen,2,44.95,89.90,East,Credit Card,Completed
+ORD-10673,2026-11-01,CUST-1273,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,East,Debit Card,Returned
+ORD-10416,2026-10-23,CUST-1243,Adjustable Dumbbell Set,Fitness & Outdoors,2,149.00,298.00,North,Credit Card,Completed
+ORD-10113,2026-09-20,CUST-1211,Adjustable Laptop Stand,Office Supplies,1,29.99,29.99,North,Net Banking,Completed
+ORD-10318,2026-08-23,CUST-1226,Standing Desk Converter,Office Supplies,1,159.00,159.00,West,UPI,Completed
+ORD-10465,2026-11-21,CUST-1151,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,East,Net Banking,Completed
+ORD-10011,2026/09/21,CUST-1276,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,East,Debit Card,Returned
+ORD-10121,2026-09-01,CUST-1152,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,North,Debit Card,Returned
+ORD-10369,2026-10-09,CUST-1087,Smart Fitness Tracker Band,Fitness & Outdoors,3,74.99,224.97,South,Credit Card,Completed
+ORD-10681,2026-10-02,CUST-1028,Ergonomic Wireless Mouse,Electronics,3,34.99,104.97,South,Net Banking,Completed
+ORD-10554,2026-11-10,CUST-1196,Standing Desk Converter,Office Supplies,2,159.00,318.00,North,Credit Card,Completed
+ORD-10341,2026-10-16,CUST-1188,Adjustable Laptop Stand,Office Supplies,2,29.99,,West,UPI,Completed
+ORD-10515,2026-11-01,CUST-1094,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,East,Credit Card,Completed
+ORD-10398,2026-11-22,CUST-1117,Standing Desk Converter,Office Supplies,3,159.00,477.00,South,Debit Card,Completed
+ORD-10514,2026-11-18,CUST-1111,Non-Stick Cookware Set,Home & Kitchen,3,119.00,357.00,North,Net Banking,Completed
+ORD-10176,2026-11-18,CUST-1114,Polarized Sunglasses,Apparel & Accessories,4,49.50,198.00,South,Debit Card,Completed
+ORD-10154,2026-11-21,CUST-1088,Travel Weekender Duffel,Apparel & Accessories,3,85.00,255.00,West,Credit Card,Completed
+ORD-10242,2026-10-16,CUST-1134,Adjustable Laptop Stand,Office Supplies,1,29.99,29.99,North,Credit Card,Completed
+ORD-10137,2026-10-04,CUST-1056,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,North,UPI,Completed
+ORD-10431,2026-10-10,CUST-1003,USB-C Multiport Hub,Electronics,2,39.50,79.00,West,Net Banking,Completed
+ORD-10019,2026/10/22,CUST-1085,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,North,Debit Card,Completed
+ORD-10275,2026-09-02,CUST-1077,Ergonomic Wireless Mouse,Electronics,2,34.99,69.98,West,Credit Card,Completed
+ORD-10410,2026-10-12,CUST-1082,Portable SSD 1TB,Electronics,1,99.99,99.99,North,Net Banking,Cancelled
+ORD-10707,2026-11-14,CUST-1142,Polarized Sunglasses,Apparel & Accessories,1,49.50,49.50,East,Credit Card,Completed
+ORD-10530,2026-08-13,CUST-1266,Wireless Noise-Canceling Headphones,Electronics,3,129.99,389.97,South,UPI,Completed
+ORD-10204,2026-11-13,CUST-1029,Merino Wool Crewneck Sweater,Apparel & Accessories,1,78.00,78.00,North,Cash on Delivery,Completed
+ORD-10557,2026-10-08,CUST-1086,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,North,Credit Card,Completed
+ORD-10163,2026-11-05,CUST-1044,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,East,Cash on Delivery,Completed
+ORD-10175,2026-11-05,CUST-1064,USB-C Multiport Hub,Electronics,1,39.50,39.50,West,Credit Card,Completed
+ORD-10281,2026-11-03,CUST-1040,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,West,Debit Card,Cancelled
+ORD-10157,2026-11-03,CUST-1121,Mechanical Keyboard,Electronics,1,89.00,89.00,East,UPI,Completed
+ORD-10343,2026-10-30,CUST-1217,Ergonomic Mesh Office Chair,Office Supplies,2,219.00,438.00,South,Credit Card,Completed
+ORD-10346,2026-10-07,CUST-1233,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,East,UPI,Completed
+ORD-10107,2026-10-28,CUST-1196,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,North,Debit Card,Completed
+ORD-10737,2026-11-10,CUST-1081,Merino Wool Crewneck Sweater,Apparel & Accessories,2,78.00,156.00,East,Credit Card,Completed
+ORD-10300,2026-10-22,CUST-1086,Ergonomic Mesh Office Chair,Office Supplies,2,219.00,438.00,East,UPI,Returned
+ORD-10135,2026-10-06,CUST-1059,Travel Weekender Duffel,Apparel & Accessories,1,85.00,85.00,South,UPI,Completed
+ORD-10373,2026-10-14,CUST-1249,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,South,Credit Card,Completed
+ORD-10712,2026-10-12,CUST-1252,Non-Stick Cookware Set,Home & Kitchen,3,119.00,357.00,East,UPI,Completed
+ORD-10337,2026-10-17,CUST-1197,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,North,Credit Card,Completed
+ORD-10081,2026-10-08,CUST-1157,Wireless Noise-Canceling Headphones,Electronics,2,129.99,259.98,South, Upi ,Returned
+ORD-10507,2026-10-28,CUST-1279,Standing Desk Converter,Office Supplies,2,159.00,318.00,South,UPI,Completed
+ORD-10386,2026-11-25,CUST-1086,Ergonomic Mesh Office Chair,Office Supplies,3,219.00,657.00,East,UPI,Completed
+ORD-10071,2026-11-03,CUST-1160,Wireless Noise-Canceling Headphones,Electronics,4,129.99,519.96,East,COD,Completed
+ORD-10649,2026-10-19,CUST-1149,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,South,UPI,Completed
+ORD-10492,2026-10-18,CUST-1276,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,East,Cash on Delivery,Completed
+ORD-10461,2026-10-29,CUST-1024,Insulated Stainless Water Bottle,Fitness & Outdoors,2,26.50,53.00,South,UPI,Returned
+ORD-10666,2026-11-10,CUST-1277,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,,Credit Card,Completed
+ORD-10651,2026-10-24,CUST-1131,Polarized Sunglasses,Apparel & Accessories,1,49.50,49.50,South,UPI,Completed
+ORD-10704,2026-10-26,CUST-1129,Wireless Noise-Canceling Headphones,Electronics,2,129.99,259.98,North,UPI,Cancelled
+ORD-10327,2026-10-04,CUST-1220,Travel Weekender Duffel,Apparel & Accessories,1,85.00,85.00,West,Credit Card,Completed
+ORD-10336,2026-10-20,CUST-1078,Smart Fitness Tracker Band,Fitness & Outdoors,3,74.99,224.97,North,Credit Card,Completed
+ORD-10660,2026-11-08,CUST-1159,Merino Wool Crewneck Sweater,Apparel & Accessories,2,78.00,156.00,North,Cash on Delivery,Completed
+ORD-10355,2026-10-16,CUST-1156,Merino Wool Crewneck Sweater,Apparel & Accessories,1,78.00,78.00,East,Debit Card,Completed
+ORD-10085,2026-09-24,CUST-1246,HEPA Air Purifier,Home & Kitchen,5,139.00,695.00,North,Net Banking,Completed
+ORD-10631,2026-10-14,CUST-1020,Standing Desk Converter,Office Supplies,1,159.00,,West,Net Banking,Completed
+ORD-10681,2026-10-02,CUST-1028,Ergonomic Wireless Mouse,Electronics,3,34.99,104.97,South,Net Banking,Completed
+ORD-10222,2026-10-24,CUST-1014,Premium Notebook Pack (3-Count),Office Supplies,5,18.50,92.50,East,UPI,Completed
+ORD-10640,2026-09-21,CUST-1235,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,North,Net Banking,Completed
+ORD-10039,2026-11-25,CUST-1083,Travel Weekender Duffel,Apparel & Accessories,2,85.00,170.00,North,Cash on Delivery,Completed
+ORD-10376,2026-11-01,CUST-1182,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,East,Net Banking,Completed
+ORD-10684,2026-09-08,CUST-1037,Adjustable Laptop Stand,Office Supplies,2,29.99,59.98,South,Debit Card,Returned
+ORD-10277,2026-10-21,CUST-1017,27-Inch IPS Monitor,Electronics,1,249.00,249.00,South,UPI,Completed
+ORD-10313,2026-10-21,CUST-1089,Standing Desk Converter,Office Supplies,1,159.00,159.00,North,Net Banking,Completed
+ORD-10045,2026-09-26,CUST-1117,Portable SSD 1TB,Electronics,1,99.99,99.99,South,Net Banking,Returned
+ORD-10027,2026-09-02,CUST-1122,27-Inch IPS Monitor,Electronics,1,249.00,249.00,West,Cash on Delivery,Completed
+ORD-10742,2026-09-20,CUST-1047,Portable SSD 1TB,Electronics,1,99.99,99.99,East,Net Banking,Completed
+ORD-10368,2026-08-28,CUST-1228,Water-Resistant Laptop Backpack,Apparel & Accessories,4,64.99,259.96,West,Credit Card,Completed
+ORD-10468,2026-09-30,CUST-1246,Standing Desk Converter,Office Supplies,2,159.00,318.00,West,Debit Card,Cancelled
+ORD-10131,2026-11-03,CUST-1047,Noise-Dampening Desk Mat,Office Supplies,5,24.00,110.00,North,Credit Card,Returned
+ORD-10464,2026-11-09,CUST-1259,Smart Fitness Tracker Band,Fitness & Outdoors,5,74.99,374.95,West,UPI,Completed
+ORD-10250,2026-10-09,CUST-1147,HEPA Air Purifier,Home & Kitchen,2,139.00,278.00,West,UPI,Completed
+ORD-10491,2026-11-01,CUST-1192,Insulated Stainless Water Bottle,Fitness & Outdoors,2,26.50,53.00,East,Credit Card,Completed
+ORD-10531,2026-10-23,CUST-1185,Wireless Noise-Canceling Headphones,Electronics,5,129.99,649.95,North,Credit Card,Completed
+ORD-10294,2026-10-27,CUST-1252,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,North,UPI,Completed
+ORD-10192,2026-09-30,CUST-1022,Polarized Sunglasses,Apparel & Accessories,2,49.50,99.00,South,UPI,Completed
+ORD-10650,2026-09-16,CUST-1213,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,West,Credit Card,Completed
+ORD-10638,2026-09-12,CUST-1172,Adjustable Laptop Stand,Office Supplies,1,29.99,29.99,North,UPI,Completed
+ORD-10006,2026-11-04,CUST-1186,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,North,Credit Card,Completed
+ORD-10243,2026-10-12,CUST-1160,Premium Notebook Pack (3-Count),Office Supplies,1,18.50,18.50,North,Cash on Delivery,Completed
+ORD-10629,2026-09-16,CUST-1105,27-Inch IPS Monitor,Electronics,3,249.00,747.00,South,Credit Card,Completed
+ORD-10215,2026-11-09,CUST-1241,Wireless Noise-Canceling Headphones,Electronics,3,129.99,389.97,South,Net Banking,Completed
+ORD-10321,2026-08-27,CUST-1180,Noise-Dampening Desk Mat,Office Supplies,2,24.00,48.00,South,UPI,Completed
+ORD-10542,2026-10-29,CUST-1278,Smart Fitness Tracker Band,Fitness & Outdoors,1,74.99,74.99,South,Net Banking,Cancelled
+ORD-10020,16-09-2026,CUST-1160,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,South,Credit Card,Completed
+ORD-10727,2026-10-05,CUST-1090,Ergonomic Mesh Office Chair,Office Supplies,2,219.00,438.00,East,UPI,Completed
+ORD-10052,2026-09-24,CUST-1221,Polarized Sunglasses,Apparel & Accessories,1,49.50,49.50,south,Credit Card,Completed
+ORD-10389,2026-10-10,CUST-1116,Wireless Noise-Canceling Headphones,Electronics,3,129.99,389.97,North,Credit Card,Completed
+ORD-10245,2026-10-29,CUST-1042,Noise-Dampening Desk Mat,Office Supplies,2,24.00,48.00,North,UPI,Completed
+ORD-10077,2026-10-09,CUST-1195,Non-Stick Cookware Set,Home & Kitchen,3,119.00,357.00,North,Credit card ,Completed
+ORD-10541,2026-10-19,CUST-1080,Water-Resistant Laptop Backpack,Apparel & Accessories,4,64.99,259.96,East,UPI,Completed
+ORD-10405,2026-09-22,CUST-1249,Standing Desk Converter,Office Supplies,two,159.00,159.00,North,Credit Card,Completed
+ORD-10290,2026-09-09,CUST-1086,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,East,Debit Card,Cancelled
+ORD-10594,2026-10-14,CUST-1227,Non-Slip Yoga Mat,Fitness & Outdoors,2,38.00,76.00,West,Net Banking,Completed
+ORD-10580,2026-09-27,CUST-1178,Travel Weekender Duffel,Apparel & Accessories,2,85.00,170.00,North,Debit Card,Completed
+ORD-10317,2026-10-15,CUST-1058,Premium Notebook Pack (3-Count),Office Supplies,2,18.50,37.00,West,Debit Card,Completed
+ORD-10692,2026-08-21,CUST-1156,Polarized Sunglasses,Apparel & Accessories,1,49.50,49.50,South,Credit Card,Completed
+ORD-10229,2026-09-23,CUST-1063,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,West,Net Banking,Returned
+ORD-10667,2026-08-31,CUST-1201,Ergonomic Wireless Mouse,Electronics,3,34.99,94.97,East,UPI,Completed
+ORD-10655,2026-10-14,CUST-1107,Premium Notebook Pack (3-Count),Office Supplies,3,18.50,55.50,West,Credit Card,Returned
+ORD-10319,2026-12-03,CUST-1231,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,West,UPI,Completed
+ORD-10235,2026-10-26,CUST-1020,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,West,Cash on Delivery,Completed
+ORD-10513,2026-10-13,CUST-1208,Noise-Dampening Desk Mat,Office Supplies,2,24.00,48.00,West,UPI,Completed
+ORD-10212,2026-09-02,CUST-1149,Smart Fitness Tracker Band,Fitness & Outdoors,1,74.99,74.99,West,Credit Card,Completed
+ORD-10082,2026-10-24,CUST-1099,27-Inch IPS Monitor,Electronics,1,249.00,249.00,East, Upi ,Completed
+ORD-10441,2026-11-13,CUST-1247,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,North,Credit Card,Completed
+ORD-10529,2026-10-22,CUST-1147,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,East,Credit Card,Completed
+ORD-10223,2026-10-26,CUST-1246,Portable SSD 1TB,Electronics,2,99.99,189.98,East,Debit Card,Completed
+ORD-10729,2026-10-19,CUST-1277,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,East,Credit Card,Completed
+ORD-10351,2026-09-20,CUST-1242,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,West,Credit Card,Completed
+ORD-10676,2026-10-18,CUST-1238,Stainless Steel Electric Kettle,Home & Kitchen,3,44.95,134.85,North,Cash on Delivery,Completed
+ORD-10132,2026-10-31,CUST-1106,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,North,Net Banking,Completed
+ORD-10686,2026-10-03,CUST-1116,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,South,UPI,Completed
+ORD-10109,2026-08-30,CUST-1136,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,West,Net Banking,Completed
+ORD-10699,2026-10-23,CUST-1200,HEPA Air Purifier,Home & Kitchen,2,139.00,278.00,South,Credit Card,Completed
+ORD-10685,2026-08-31,CUST-1213,Smart Fitness Tracker Band,Fitness & Outdoors,2,74.99,149.98,South,Debit Card,Completed
+ORD-10084,2026-11-23,CUST-1150,Adjustable Laptop Stand,Office Supplies,2,29.99,59.98,East,Credit Card,Completed
+ORD-10138,2026-09-23,CUST-1167,Smart LED Desk Lamp,Home & Kitchen,2,32.00,64.00,South,UPI,Completed
+ORD-10423,2026-10-20,CUST-1244,Non-Slip Yoga Mat,Fitness & Outdoors,1,38.00,38.00,West,Net Banking,Cancelled
+ORD-10323,2026-09-24,CUST-1065,Adjustable Laptop Stand,Office Supplies,1,29.99,29.99,East,Net Banking,Completed
+ORD-10625,2026-10-20,CUST-1141,USB-C Multiport Hub,Electronics,1,39.50,39.50,North,UPI,Completed
+ORD-10567,2026-11-04,CUST-1113,27-Inch IPS Monitor,Electronics,2,249.00,498.00,South,UPI,Completed
+ORD-10384,2026-09-13,CUST-1001,Smart Fitness Tracker Band,Fitness & Outdoors,3,74.99,224.97,East,UPI,Completed
+ORD-10261,2026-09-26,CUST-1074,Water-Resistant Laptop Backpack,Apparel & Accessories,2,64.99,129.98,West,Debit Card,Completed
+ORD-10177,2026-10-03,CUST-1042,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,North,UPI,Completed
+ORD-10583,2026-10-14,CUST-1231,Mechanical Keyboard,Electronics,2,89.00,178.00,South,UPI,Completed
+ORD-10320,2026-11-02,CUST-1180,Smart Fitness Tracker Band,Fitness & Outdoors,1,74.99,74.99,North,Credit Card,Completed
+ORD-10237,2026-10-16,CUST-1055,Non-Slip Yoga Mat,Fitness & Outdoors,1,38.00,38.00,West,Debit Card,Completed
+ORD-10719,2026-11-17,CUST-1275,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,North,UPI,Completed
+ORD-10559,2026-10-30,CUST-1269,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,East,Credit Card,Cancelled
+ORD-10359,2026-09-19,CUST-1267,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,East,UPI,Completed
+ORD-10291,2026-10-26,CUST-1254,Adjustable Laptop Stand,Office Supplies,1,29.99,,North,Credit Card,Completed
+ORD-10170,2026-10-14,CUST-1270,Mechanical Keyboard,Electronics,3,89.00,267.00,East,UPI,Completed
+ORD-10217,2026-10-12,CUST-1144,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,North,Debit Card,Returned
+ORD-10534,2026-08-09,CUST-1090,Stainless Steel Electric Kettle,Home & Kitchen,2,44.95,89.90,South,Credit Card,Completed
+ORD-10417,2026-09-26,CUST-1141,Non-Stick Cookware Set,Home & Kitchen,3,119.00,357.00,South,Credit Card,Completed
+ORD-10279,2026-08-23,CUST-1109,Smart Fitness Tracker Band,Fitness & Outdoors,1,74.99,74.99,West,UPI,Completed
+ORD-10745,2026-10-28,CUST-1278,Adjustable Laptop Stand,Office Supplies,3,29.99,89.97,North,Net Banking,Completed
+ORD-10518,2026-10-12,CUST-1061,Portable SSD 1TB,Electronics,1,99.99,99.99,East,Net Banking,Cancelled
+ORD-10025,2026-09-29,CUST-1056,USB-C Multiport Hub,Electronics,2,39.50,79.00,North,Credit Card,Completed
+ORD-10098,2026-09-28,CUST-1207,Insulated Stainless Water Bottle,Fitness & Outdoors,2,26.50,53.00,South,Debit Card,completed
+ORD-10603,2026-10-20,CUST-1028,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,East,Credit Card,Completed
+ORD-10495,2026-09-15,CUST-1250,Non-Slip Yoga Mat,Fitness & Outdoors,1,38.00,38.00,East,Credit Card,Completed
+ORD-10329,2026-11-15,CUST-1081,Stainless Steel Electric Kettle,Home & Kitchen,5,44.95,224.75,South,Cash on Delivery,Cancelled
+ORD-10550,2026-10-13,CUST-1162,Polarized Sunglasses,Apparel & Accessories,1,49.50,49.50,West,Credit Card,Completed
+ORD-10190,2026-11-01,CUST-1137,Travel Weekender Duffel,Apparel & Accessories,1,85.00,85.00,East,Net Banking,Completed
+ORD-10622,2026-10-25,CUST-1269,Smart Fitness Tracker Band,Fitness & Outdoors,5,74.99,374.95,West,Credit Card,Cancelled
+ORD-10094,2026-10-06,CUST-1166,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,West,Net Banking,completed
+ORD-10033,2026-09-27,CUST-1136,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,West,Cash on Delivery,Completed
+ORD-10012,08-09-2026,CUST-1253,Wireless Noise-Canceling Headphones,Electronics,3,129.99,389.97,North,Credit Card,Completed
+ORD-10609,2026-09-09,CUST-1023,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,South,UPI,Completed
+ORD-10392,2026-09-03,CUST-1106,Smart Fitness Tracker Band,Fitness & Outdoors,2,74.99,149.98,East,UPI,Completed
+ORD-10652,2026-09-29,CUST-1203,Water-Resistant Laptop Backpack,Apparel & Accessories,3,64.99,194.97,North,Net Banking,Cancelled
+ORD-10403,2026-11-08,CUST-1268,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,North,UPI,Completed
+ORD-10458,2026-09-02,CUST-1114,Mechanical Keyboard,Electronics,3,89.00,267.00,West,Credit Card,Completed
+ORD-10511,2026-10-23,CUST-1246,USB-C Multiport Hub,Electronics,2,39.50,79.00,South,Credit Card,Completed
+ORD-10612,2026-10-13,CUST-1133,Noise-Dampening Desk Mat,Office Supplies,2,24.00,48.00,North,UPI,Completed
+ORD-10584,2026-10-27,CUST-1010,Premium Notebook Pack (3-Count),Office Supplies,2,18.50,37.00,North,UPI,Completed
+ORD-10639,2026-09-26,CUST-1229,USB-C Multiport Hub,Electronics,1,39.50,39.50,North,Credit Card,Completed
+ORD-10449,2026-10-23,CUST-1067,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,South,Credit Card,Completed
+ORD-10728,2026-11-04,CUST-1155,Stainless Steel Electric Kettle,Home & Kitchen,2,44.95,89.90,North,Cash on Delivery,Returned
+ORD-10127,2026-11-18,CUST-1156,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,West,Credit Card,Completed
+ORD-10485,2026-10-21,CUST-1037,Merino Wool Crewneck Sweater,Apparel & Accessories,1,78.00,78.00,East,Credit Card,Completed
+ORD-10665,2026-10-15,CUST-1139,Portable SSD 1TB,Electronics,3,99.99,299.97,East,Credit Card,Completed
+ORD-10561,2026-08-21,CUST-1183,Non-Slip Yoga Mat,Fitness & Outdoors,3,38.00,114.00,South,Net Banking,Cancelled
+ORD-10571,2026-09-01,CUST-1008,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,East,Debit Card,Completed
+ORD-10451,2026-10-25,CUST-1049,HEPA Air Purifier,Home & Kitchen,1,-19.99,139.00,East,UPI,Completed
+ORD-10272,2026-11-05,CUST-1119,USB-C Multiport Hub,Electronics,1,39.50,39.50,South,Debit Card,Completed
+ORD-10144,2026-09-05,CUST-1143,Standing Desk Converter,Office Supplies,3,159.00,477.00,West,Net Banking,Completed
+ORD-10122,2026-10-13,CUST-1140,Polarized Sunglasses,Apparel & Accessories,4,49.50,198.00,West,Cash on Delivery,Completed
+ORD-10121,2026-09-01,CUST-1152,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,North,Debit Card,Returned
+ORD-10147,2026-10-13,CUST-1193,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,South,Credit Card,Cancelled
+ORD-10697,2026-10-22,CUST-1086,Portable SSD 1TB,Electronics,3,99.99,299.97,North,Credit Card,Completed
+ORD-10433,2026-10-12,CUST-1157,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,North,UPI,Completed
+ORD-10142,2026-10-16,CUST-1063,Non-Stick Cookware Set,Home & Kitchen,3,119.00,357.00,East,Cash on Delivery,Completed
+ORD-10247,2026-09-16,CUST-1251,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,North,Credit Card,Completed
+ORD-10240,2026-11-11,CUST-1219,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,North,Cash on Delivery,Completed
+ORD-10173,2026-10-01,CUST-1226,Espresso Coffee Maker,Home & Kitchen,2,179.50,359.00,South,Debit Card,Completed
+ORD-10413,2026-10-02,CUST-1229,27-Inch IPS Monitor,Electronics,2,249.00,,South,Credit Card,Cancelled
+ORD-10029,2026-10-22,CUST-1250,Mechanical Keyboard,Electronics,1,89.00,89.00,North,UPI,Completed
+ORD-10535,2026-10-12,CUST-1132,Non-Slip Yoga Mat,Fitness & Outdoors,2,38.00,76.00,West,UPI,Completed
+ORD-10695,2026-10-22,CUST-1190,Polarized Sunglasses,Apparel & Accessories,3,49.50,148.50,North,Credit Card,Completed
+ORD-10100,2026-10-24,CUST-1063,Portable SSD 1TB, electronics ,2,99.99,199.98,North,Credit Card,Completed
+ORD-10596,2026-10-01,CUST-1232,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,North,,Completed
+ORD-10080,2026-09-20,CUST-1189,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,West,debit card,Completed
+ORD-10282,2026-09-28,CUST-1072,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,West,Credit Card,Completed
+ORD-10111,2026-11-14,CUST-1117,Travel Weekender Duffel,Apparel & Accessories,5,85.00,425.00,East,UPI,Completed
+ORD-10126,2026-10-16,CUST-1114,Standing Desk Converter,Office Supplies,4,159.00,636.00,South,,Completed
+ORD-10516,2026-10-17,CUST-1118,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,North,Net Banking,Completed
+ORD-10644,2026-10-19,CUST-1091,Non-Slip Yoga Mat,Fitness & Outdoors,4,38.00,152.00,North,Credit Card,Completed
+ORD-10743,2026-08-18,CUST-1233,HEPA Air Purifier,Home & Kitchen,3,139.00,417.00,South,UPI,Completed
+ORD-10078,2026-09-29,CUST-1142,Noise-Dampening Desk Mat,Office Supplies,4,24.00,96.00,North, Upi ,Completed
+ORD-10643,2026-10-17,CUST-1153,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,South,Credit Card,Completed
+ORD-10260,2026-09-27,CUST-1214,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,East,Debit Card,Completed
+ORD-10169,2026-09-17,CUST-1249,USB-C Multiport Hub,Electronics,1,39.50,39.50,North,UPI,Completed
+ORD-10572,2026-10-24,CUST-1017,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,East,Credit Card,Completed
+ORD-10046,2026-09-24,CUST-1261,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,North,Net Banking,Completed
+ORD-10483,2026-10-12,CUST-1050,Ergonomic Wireless Mouse,Electronics,2,34.99,69.98,East,Credit Card,Completed
+ORD-10617,2026-11-14,CUST-1157,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,North,UPI,Completed
+ORD-10118,2026-11-07,CUST-1026,Smart Fitness Tracker Band,Fitness & Outdoors,3,74.99,224.97,West,UPI,Completed
+ORD-10462,2026-09-08,CUST-1256,Portable SSD 1TB,Electronics,1,99.99,99.99,West,Net Banking,Completed
+ORD-10334,2026-11-02,CUST-1053,Espresso Coffee Maker,Home & Kitchen,1,179.50,205.00,East,UPI,Completed
+ORD-10219,2026-10-26,CUST-1243,HEPA Air Purifier,Home & Kitchen,2,139.00,278.00,South,Credit Card,Completed
+ORD-10162,2026-08-23,CUST-1097,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,West,Debit Card,Completed
+ORD-10231,2026-09-17,CUST-1276,Ergonomic Wireless Mouse,Electronics,2,34.99,69.98,North,UPI,Completed
+ORD-10197,2026-09-22,CUST-1229,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,West,Debit Card,Completed
+ORD-10429,2026-09-13,CUST-1042,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,North,Debit Card,Completed
+ORD-10440,2026-09-16,CUST-1135,Merino Wool Crewneck Sweater,Apparel & Accessories,1,78.00,78.00,South,Credit Card,Completed
+ORD-10436,2026-10-25,CUST-1020,Espresso Coffee Maker,Home & Kitchen,2,179.50,359.00,East,UPI,Completed
+ORD-10444,2026-11-01,CUST-1161,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,East,Credit Card,Completed
+ORD-10489,2026-10-18,CUST-1145,Travel Weekender Duffel,Apparel & Accessories,1,85.00,85.00,West,Credit Card,Completed
+ORD-10134,2026-11-08,CUST-1068,USB-C Multiport Hub,Electronics,2,39.50,79.00,North,Credit Card,Completed
+ORD-10632,2026-10-14,CUST-1021,Noise-Dampening Desk Mat,Office Supplies,2,24.00,48.00,West,Credit Card,Completed
+ORD-10726,2026-10-25,CUST-1146,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,North,UPI,Completed
+ORD-10288,2026-09-02,CUST-1167,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,South,Credit Card,Cancelled
+ORD-10678,2026-10-20,CUST-1001,Merino Wool Crewneck Sweater,Apparel & Accessories,1,78.00,78.00,North,UPI,Completed
+ORD-10104,2026-11-16,CUST-1260,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,North,UPI,Returned
+ORD-10375,2026-09-03,CUST-1124,Portable SSD 1TB,Electronics,1,99.99,99.99,West,Credit Card,Completed
+ORD-10675,2026-10-14,CUST-1121,Portable SSD 1TB,Electronics,1,99.99,99.99,West,UPI,Completed
+ORD-10459,2026-10-25,CUST-1024,Smart Fitness Tracker Band,Fitness & Outdoors,1,74.99,74.99,East,UPI,Completed
+ORD-10445,2026-10-22,CUST-1088,Non-Stick Cookware Set,Home & Kitchen,4,119.00,501.50,North,UPI,Completed
+ORD-10421,2026-10-18,CUST-1164,Ergonomic Mesh Office Chair,Office Supplies,2,219.00,438.00,West,Credit Card,Completed
+ORD-10730,2026-11-01,CUST-1243,HEPA Air Purifier,Home & Kitchen,2,139.00,278.00,North,UPI,Completed
+ORD-10536,2026-10-29,CUST-1235,Noise-Dampening Desk Mat,Office Supplies,3,24.00,72.00,,Credit Card,Completed
+ORD-10348,2026-09-07,CUST-1138,Water-Resistant Laptop Backpack,Apparel & Accessories,2,64.99,129.98,North,Net Banking,Completed
+ORD-10196,2026-09-21,CUST-1059,USB-C Multiport Hub,Electronics,1,39.50,39.50,South,UPI,Completed
+ORD-10330,2026-11-09,CUST-1155,Mechanical Keyboard,Electronics,1,89.00,89.00,South,Credit Card,Completed
+ORD-10522,2026-10-17,CUST-1061,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,East,Credit Card,Completed
+ORD-10585,2026-10-14,CUST-1199,Portable SSD 1TB,Electronics,1,99.99,99.99,East,UPI,Completed
+ORD-10395,2026-08-31,CUST-1060,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,West,Credit Card,Completed
+ORD-10677,2026-09-04,CUST-1195,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,West,Net Banking,Cancelled
+ORD-10736,2026-09-07,CUST-1031,Wireless Noise-Canceling Headphones,Electronics,3,129.99,389.97,South,Credit Card,Completed
+ORD-10016,12-10-2026,CUST-1102,USB-C Multiport Hub,Electronics,2,39.50,79.00,East,Debit Card,Completed
+ORD-10563,2026-10-07,CUST-1274,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,North,Credit Card,Completed
+ORD-10119,2026-11-01,CUST-1113,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,East,UPI,Completed
+ORD-10255,2026-11-10,CUST-1124,Wireless Noise-Canceling Headphones,Electronics,2,129.99,259.98,South,UPI,Cancelled
+ORD-10679,2026-09-16,CUST-1163,Portable SSD 1TB,Electronics,1,99.99,99.99,West,Debit Card,Returned
+ORD-10129,2026-11-17,CUST-1144,Mechanical Keyboard,Electronics,1,89.00,89.00,South,Credit Card,Completed
+ORD-10424,2026-09-14,CUST-1050,Espresso Coffee Maker,Home & Kitchen,2,179.50,359.00,East,Cash on Delivery,Cancelled
+ORD-10437,2026-09-04,CUST-1011,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,South,Debit Card,Completed
+ORD-10738,2026-10-13,CUST-1111,Standing Desk Converter,Office Supplies,1,159.00,159.00,East,UPI,Completed
+ORD-10076,2026-11-04,CUST-1138,HEPA Air Purifier,Home & Kitchen,3,139.00,417.00,North,net banking,Completed
+ORD-10432,2026-10-14,CUST-1010,Adjustable Laptop Stand,Office Supplies,1,29.99,29.99,West,Credit Card,Completed
+ORD-10262,2026-09-20,CUST-1105,Stainless Steel Electric Kettle,Home & Kitchen,4,44.95,179.80,West,Credit Card,Completed
+ORD-10249,2026-10-17,CUST-1024,Stainless Steel Electric Kettle,Home & Kitchen,2,44.95,89.90,North,Net Banking,Returned
+ORD-10208,2026-10-17,CUST-1108,Travel Weekender Duffel,Apparel & Accessories,2,85.00,170.00,North,Net Banking,Completed
+ORD-10332,2026-09-02,CUST-1110,HEPA Air Purifier,Home & Kitchen,2,139.00,278.00,South,Debit Card,Completed
+ORD-10183,2026-11-19,CUST-1279,Smart LED Desk Lamp,Home & Kitchen,2,32.00,64.00,South,Debit Card,Completed
+ORD-10592,2026-10-16,CUST-1092,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,North,UPI,Completed
+ORD-10140,2026-09-27,CUST-1161,Premium Notebook Pack (3-Count),Office Supplies,4,18.50,74.00,East,Debit Card,Completed
+ORD-10298,2026-10-08,CUST-1246,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,West,UPI,Completed
+ORD-10615,2026-08-16,CUST-1198,27-Inch IPS Monitor,Electronics,1,249.00,249.00,East,Cash on Delivery,Completed
+ORD-10256,2026-09-20,CUST-1023,HEPA Air Purifier,Home & Kitchen,2,139.00,278.00,East,UPI,Completed
+ORD-10546,2026-10-19,CUST-1133,Mechanical Keyboard,Electronics,1,89.00,89.00,South,UPI,Completed
+ORD-10669,2026-11-02,CUST-1240,Mechanical Keyboard,Electronics,2,89.00,178.00,East,Debit Card,Completed
+ORD-10063,2026-10-10,CUST-1181,27-Inch IPS Monitor,Electronics,3,249.00,747.00,West,Debit Card,Completed
+ORD-10207,2026-10-26,CUST-1173,Water-Resistant Laptop Backpack,Apparel & Accessories,3,64.99,194.97,North,Credit Card,Completed
+ORD-10305,2026-09-26,CUST-1059,Mechanical Keyboard,Electronics,2,89.00,178.00,East,Credit Card,Returned
+ORD-10693,2026-11-28,CUST-1014,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,North,UPI,Completed
+ORD-10174,2026-09-16,CUST-1071,Insulated Stainless Water Bottle,Fitness & Outdoors,2,26.50,53.00,West,Debit Card,Completed
+ORD-10102,2026-10-26,CUST-1261,  Standing Desk Converter  ,Office Supplies,3,159.00,477.00,West,Credit Card,Completed
+ORD-10724,2026-09-09,CUST-1213,Mechanical Keyboard,Electronics,2,89.00,178.00,South,Cash on Delivery,Completed
+ORD-10502,2026-10-01,CUST-1115,Non-Slip Yoga Mat,Fitness & Outdoors,1,38.00,38.00,South,Credit Card,Completed
+ORD-10087,2026-08-31,CUST-1128,27-Inch IPS Monitor,Electronics,2,249.00,498.00,East,Credit Card,Completed
+ORD-10053,2026-11-11,CUST-1087,Premium Notebook Pack (3-Count),Office Supplies,1,18.50,18.50, East,Credit Card,Completed
+ORD-10705,2026-09-18,CUST-1063,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,East,Debit Card,Completed
+ORD-10206,2026-09-26,CUST-1274,Portable SSD 1TB,Electronics,1,99.99,99.99,West,Credit Card,Completed
+ORD-10641,2026-10-17,CUST-1244,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,East,Credit Card,Completed
+ORD-10074,2026-09-29,CUST-1216,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,South,net banking,Completed
+ORD-10062,2026-09-16,CUST-1216,Smart LED Desk Lamp,Home & Kitchen,4,32.00,128.00, NORTH ,Net Banking,Completed
+ORD-10586,2026-10-21,CUST-1057,Portable SSD 1TB,Electronics,1,99.99,99.99,West,Credit Card,Cancelled
+ORD-10472,2026-09-20,CUST-1148,Ergonomic Mesh Office Chair,Office Supplies,4,219.00,876.00,South,Cash on Delivery,Returned
+ORD-10225,2026-10-30,CUST-1242,Insulated Stainless Water Bottle,Fitness & Outdoors,2,26.50,53.00,South,UPI,Returned
+ORD-10203,2026-10-08,CUST-1265,Smart LED Desk Lamp,Home & Kitchen,2,32.00,64.00,North,Cash on Delivery,Completed
+ORD-10054,2026-10-28,CUST-1159,USB-C Multiport Hub,Electronics,1,39.50,39.50,north,Cash on Delivery,Completed
+ORD-10252,2026-10-21,CUST-1179,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,North,Cash on Delivery,Completed
+ORD-10601,2026-08-22,CUST-1196,Wireless Noise-Canceling Headphones,Electronics,4,129.99,519.96,South,Net Banking,Completed
+ORD-10092,2026-11-04,CUST-1037,Mechanical Keyboard,Electronics,2,89.00,178.00,West,Cash on Delivery,completed
+ORD-10709,2026-10-03,CUST-1252,Ergonomic Wireless Mouse,Electronics,2,34.99,69.98,North,UPI,Cancelled
+ORD-10377,2026-11-13,CUST-1015,Premium Notebook Pack (3-Count),Office Supplies,4,18.50,74.00,East,UPI,Completed
+ORD-10706,2026-10-21,CUST-1095,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,South,Cash on Delivery,Completed
+ORD-10508,2026-10-13,CUST-1193,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,South,Net Banking,Completed
+ORD-10220,2026-09-11,CUST-1154,Noise-Dampening Desk Mat,Office Supplies,3,24.00,72.00,South,UPI,Completed
+ORD-10691,2026-10-08,CUST-1241,Premium Notebook Pack (3-Count),Office Supplies,1,18.50,18.50,West,UPI,Completed
+ORD-10732,2026-10-31,CUST-1249,Stainless Steel Electric Kettle,Home & Kitchen,3,44.95,134.85,East,UPI,Completed
+ORD-10670,2026-09-18,CUST-1133,Smart Fitness Tracker Band,Fitness & Outdoors,1,74.99,74.99,West,Credit Card,Completed
+ORD-10674,2026-10-03,CUST-1175,Portable SSD 1TB,Electronics,2,99.99,199.98,East,Debit Card,Completed
+ORD-10653,2026-10-10,CUST-1243,Merino Wool Crewneck Sweater,Apparel & Accessories,1,78.00,78.00,East,Net Banking,Completed
+ORD-10480,2026-11-03,CUST-1005,Mechanical Keyboard,Electronics,1,89.00,89.00,West,UPI,Completed
+ORD-10658,2026-10-02,CUST-1155,Mechanical Keyboard,Electronics,1,89.00,89.00,South,Credit Card,Completed
+ORD-10234,2026-09-16,CUST-1148,Stainless Steel Electric Kettle,Home & Kitchen,4,44.95,179.80,North,UPI,Completed
+ORD-10146,2026-09-30,CUST-1093,Smart Fitness Tracker Band,Fitness & Outdoors,1,74.99,74.99,East,Cash on Delivery,Completed
+ORD-10198,2026-11-06,CUST-1232,Portable SSD 1TB,Electronics,1,99.99,99.99,North,UPI,Completed
+ORD-10607,2026-08-29,CUST-1221,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,East,Debit Card,Completed
+ORD-10253,2026-10-29,CUST-1153,Smart LED Desk Lamp,Home & Kitchen,0,32.00,0.00,South,Credit Card,Completed
+ORD-10545,2026-11-24,CUST-1266,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,North,UPI,Completed
+ORD-10716,2026-10-10,CUST-1225,Merino Wool Crewneck Sweater,Apparel & Accessories,1,78.00,78.00,North,Cash on Delivery,Completed
+ORD-10021,2026/09/29,CUST-1118,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,East,Credit Card,Cancelled
+ORD-10286,2026-10-27,CUST-1163,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,South,Credit Card,Completed
+ORD-10523,2026-09-10,CUST-1130,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,South,Credit Card,Completed
+ORD-10185,2026-10-30,CUST-1171,Mechanical Keyboard,Electronics,2,89.00,178.00,West,Credit Card,Completed
+ORD-10254,2026-09-10,CUST-1097,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,East,UPI,Cancelled
+ORD-10070,2026-11-18,CUST-1239,Premium Notebook Pack (3-Count),Office Supplies,1,18.50,18.50,East,UPI,Completed
+ORD-10711,2026-09-10,CUST-1001,Smart Fitness Tracker Band,Fitness & Outdoors,1,74.99,74.99,East,,Completed
+ORD-10659,2026-09-02,CUST-1260,27-Inch IPS Monitor,Electronics,4,249.00,996.00,North,Credit Card,Completed
+ORD-10239,2026-10-26,CUST-1008,Polarized Sunglasses,Apparel & Accessories,2,49.50,99.00,East,Credit Card,Completed
+ORD-10476,2026-10-17,CUST-1131,27-Inch IPS Monitor,Electronics,2,249.00,498.00,North,Credit Card,Completed
+ORD-10161,2026-08-30,CUST-1047,Noise-Dampening Desk Mat,Office Supplies,1,24.00,,East,Cash on Delivery,Completed
+ORD-10446,2026-09-29,CUST-1059,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,South,Net Banking,Completed
+ORD-10209,2026-10-21,CUST-1155,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,North,Credit Card,Completed
+ORD-10595,2026-10-20,CUST-1166,Noise-Dampening Desk Mat,Office Supplies,2,24.00,48.00,South,Debit Card,Completed
+ORD-10264,2026-10-26,CUST-1112,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,West,Credit Card,Completed
+ORD-10380,2026-11-05,CUST-1166,USB-C Multiport Hub,Electronics,2,39.50,79.00,West,UPI,Completed
+ORD-10450,2026-09-27,CUST-1269,Merino Wool Crewneck Sweater,Apparel & Accessories,5,78.00,390.00,East,Credit Card,Completed
+ORD-10195,2026-10-23,CUST-1190,Stainless Steel Electric Kettle,Home & Kitchen,2,44.95,89.90,South,Debit Card,Completed
+ORD-10182,2026-08-06,CUST-1181,27-Inch IPS Monitor,Electronics,1,249.00,249.00,East,Debit Card,Completed
+ORD-10093,2026-10-09,CUST-1156,Premium Notebook Pack (3-Count),Office Supplies,1,18.50,18.50,South,Credit Card,completed
+ORD-10544,2026-11-01,CUST-1245,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,South,UPI,Completed
+ORD-10345,2026-10-23,CUST-1034,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,West,Credit Card,Completed
+ORD-10664,2026-09-23,CUST-1081,Wireless Noise-Canceling Headphones,Electronics,4,129.99,519.96,East,Credit Card,Completed
+ORD-10414,2026-10-28,CUST-1047,27-Inch IPS Monitor,Electronics,1,249.00,249.00,West,UPI,Completed
+ORD-10302,2026-10-16,CUST-1229,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,East,Debit Card,Completed
+ORD-10358,2026-09-16,CUST-1122,Stainless Steel Electric Kettle,Home & Kitchen,5,44.95,224.75,North,Credit Card,Completed
+ORD-10431,2026-10-10,CUST-1003,USB-C Multiport Hub,Electronics,2,39.50,79.00,West,Net Banking,Completed
+ORD-10718,2026-08-22,CUST-1029,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,North,UPI,Completed
+ORD-10363,2026-10-30,CUST-1232,Espresso Coffee Maker,Home & Kitchen,3,179.50,538.50,North,Net Banking,Completed
+ORD-10443,2026-11-27,CUST-1152,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,North,Credit Card,Completed
+ORD-10110,2026-10-02,CUST-1163,Standing Desk Converter,Office Supplies,3,159.00,477.00,North,Credit Card,Completed
+ORD-10394,2026-10-06,CUST-1151,Travel Weekender Duffel,Apparel & Accessories,1,85.00,85.00,North,Credit Card,Completed
+ORD-10526,2026-10-08,CUST-1083,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,South,Debit Card,Completed
+ORD-10578,2026-10-24,CUST-1080,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,South,UPI,Completed
+ORD-10276,2026-10-02,CUST-1208,HEPA Air Purifier,Home & Kitchen,5,139.00,695.00,,UPI,Completed
+ORD-10088,2026-10-08,CUST-1227,Ergonomic Wireless Mouse,Electronics,5,34.99,174.95,South,UPI,Completed
+ORD-10145,2026-10-21,CUST-1014,Premium Notebook Pack (3-Count),Office Supplies,1,18.50,18.50,North,UPI,Cancelled
+ORD-10555,2026-09-29,CUST-1208,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,South,Credit Card,Completed
+ORD-10367,2026-09-15,CUST-1206,Stainless Steel Electric Kettle,Home & Kitchen,2,44.95,89.90,North,Net Banking,Completed
+ORD-10112,2026-09-12,CUST-1154,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,North,Credit Card,Completed
+ORD-10271,2026-08-26,CUST-1018,Water-Resistant Laptop Backpack,Apparel & Accessories,4,64.99,259.96,East,UPI,Completed
+ORD-10008,2026-09-23,CUST-1037,Adjustable Laptop Stand,Office Supplies,2,29.99,59.98,North,Debit Card,Completed
+ORD-10448,2026-11-13,CUST-1248,Travel Weekender Duffel,Apparel & Accessories,1,85.00,85.00,South,Credit Card,Completed
+ORD-10406,2026-10-24,CUST-1020,Espresso Coffee Maker,Home & Kitchen,2,179.50,359.00,,Debit Card,Completed
+ORD-10051,2026-10-22,CUST-1195,Adjustable Laptop Stand,Office Supplies,2,29.99,59.98,south,Debit Card,Completed
+ORD-10035,2026-09-20,CUST-1146,Ergonomic Wireless Mouse,Electronics,2,34.99,69.98,East,Cash on Delivery,Completed
+ORD-10628,2026-09-19,CUST-1210,Water-Resistant Laptop Backpack,Apparel & Accessories,4,64.99,259.96,West,Credit Card,Completed
+ORD-10259,2026-09-13,CUST-1219,Ergonomic Mesh Office Chair,Office Supplies,5,219.00,1095.00,West,UPI,Completed
+ORD-10124,2026-11-25,CUST-1188,27-Inch IPS Monitor,Electronics,1,249.00,249.00,South,Debit Card,Completed
+ORD-10741,2026-10-11,CUST-1043,Ergonomic Mesh Office Chair,Office Supplies,2,219.00,438.00,South,Credit Card,Completed
+ORD-10374,2026-09-18,CUST-1144,27-Inch IPS Monitor,Electronics,2,249.00,498.00,East,Cash on Delivery,Returned
+ORD-10400,2026-10-13,CUST-1076,27-Inch IPS Monitor,Electronics,1,249.00,249.00,West,Cash on Delivery,Completed
+ORD-10257,2026-11-29,CUST-1120,Polarized Sunglasses,Apparel & Accessories,2,49.50,99.00,East,Net Banking,Completed
+ORD-10083,2026-11-25,CUST-1100,Mechanical Keyboard,Electronics,1,89.00,89.00,North,Debit Card,Completed
+ORD-10181,2026-09-04,,Ergonomic Mesh Office Chair,Office Supplies,2,219.00,438.00,East,UPI,Completed
+ORD-10481,2026-11-20,CUST-1165,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,South,,Cancelled
+ORD-10606,2026-09-08,CUST-1102,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,East,UPI,Completed
+ORD-10613,2026-10-17,CUST-1270,USB-C Multiport Hub,Electronics,1,39.50,39.50,North,UPI,Completed
+ORD-10556,2026-10-25,CUST-1203,27-Inch IPS Monitor,Electronics,3,249.00,762.00,West,UPI,Completed
+ORD-10075,2026-09-10,CUST-1091,Polarized Sunglasses,Apparel & Accessories,2,49.50,99.00,West,upi,Completed
+ORD-10047,2026-10-17,CUST-1136,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,East,Credit Card,Completed
+ORD-10466,2026-11-05,CUST-1161,Noise-Dampening Desk Mat,Office Supplies,2,24.00,48.00,North,UPI,Completed
+ORD-10597,2026-09-08,CUST-1155,USB-C Multiport Hub,Electronics,1,39.50,39.50,South,UPI,Cancelled
+ORD-10605,2026-08-31,CUST-1026,Premium Notebook Pack (3-Count),Office Supplies,1,18.50,18.50,South,UPI,Completed
+ORD-10371,2026-09-20,CUST-1152,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,North,Debit Card,Completed
+ORD-10103,2026-10-03,CUST-1261,Merino Wool Crewneck Sweater,Apparel & Accessories,3,78.00,234.00,North,UPI,Completed
+ORD-10301,2026-09-28,CUST-1221,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,South,Debit Card,Completed
+ORD-10106,2026-09-28,CUST-1097,Adjustable Dumbbell Set,Fitness & Outdoors,2,149.00,298.00,North,UPI,Completed
+ORD-10528,2026-09-01,CUST-1135,Wireless Noise-Canceling Headphones,Electronics,2,129.99,259.98,East,Cash on Delivery,Completed
+ORD-10064,2026-10-15,CUST-1113,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,North,Credit Card,Completed
+ORD-10401,2026-09-07,CUST-1217,Portable SSD 1TB,Electronics,1,99.99,99.99,West,UPI,Completed
+ORD-10539,2026-09-13,CUST-1161,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,West,UPI,Cancelled
+ORD-10387,2026-08-13,CUST-1108,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,East,UPI,Completed
+ORD-10006,2026-11-04,CUST-1186,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,North,Credit Card,Completed
+ORD-10342,2026-08-28,CUST-1135,Wireless Noise-Canceling Headphones,Electronics,4,129.99,519.96,South,Credit Card,Completed
+ORD-10155,2026-09-20,CUST-1206,Standing Desk Converter,Office Supplies,3,159.00,477.00,East,Credit Card,Completed
+ORD-10034,2026-10-19,CUST-1052,USB-C Multiport Hub,Electronics,1,39.50,39.50,North,Credit Card,Completed
+ORD-10541,2026-10-19,CUST-1080,Water-Resistant Laptop Backpack,Apparel & Accessories,4,64.99,259.96,East,UPI,Completed
+ORD-10713,2026-08-08,CUST-1247,Ergonomic Wireless Mouse,Electronics,4,34.99,139.96,South,UPI,Completed
+ORD-10463,2026-10-12,CUST-1091,Adjustable Laptop Stand,Office Supplies,2,29.99,59.98,North,Debit Card,Completed
+ORD-10241,2026-11-16,CUST-1004,USB-C Multiport Hub,Electronics,1,39.50,39.50,North,,Completed
+ORD-10031,2026-11-06,CUST-1036,Adjustable Laptop Stand,Office Supplies,1,29.99,29.99,West,UPI,Completed
+ORD-10304,2026-10-08,CUST-1106,Premium Notebook Pack (3-Count),Office Supplies,-1,18.50,18.50,South,UPI,Completed
+ORD-10263,2026-09-15,CUST-1138,Smart LED Desk Lamp,Home & Kitchen,2,32.00,64.00,West,Credit Card,Completed
+ORD-10338,2026-10-15,CUST-1146,Water-Resistant Laptop Backpack,Apparel & Accessories,3,64.99,194.97,East,Credit Card,Completed
+ORD-10407,2026-10-02,CUST-1173,Polarized Sunglasses,Apparel & Accessories,1,49.50,49.50,West,Net Banking,Completed
+ORD-10017,2026/09/28,CUST-1010,Mechanical Keyboard,Electronics,3,89.00,267.00,West,Credit Card,Completed
+ORD-10056,2026-10-22,CUST-1003,Insulated Stainless Water Bottle,Fitness & Outdoors,2,26.50,53.00, NORTH ,Net Banking,Completed
+ORD-10101,2026-10-15,CUST-1048,Wireless Noise-Canceling Headphones,home & kitchen,1,129.99,129.99,North,Net Banking,Completed
+ORD-10022,07-11-2026,CUST-1037,Espresso Coffee Maker,Home & Kitchen,2,179.50,359.00,North,Credit Card,Cancelled
+ORD-10621,2026-10-14,CUST-1106,Noise-Dampening Desk Mat,Office Supplies,2,24.00,48.00,West,Net Banking,Completed
+ORD-10494,2026-11-01,CUST-1028,Travel Weekender Duffel,Apparel & Accessories,2,85.00,170.00,North,UPI,Completed
+ORD-10248,2026-10-16,CUST-1237,Premium Notebook Pack (3-Count),Office Supplies,2,18.50,37.00,South,Net Banking,Completed
+ORD-10397,2026-11-05,CUST-1032,Portable SSD 1TB,Electronics,2,99.99,199.98,North,Credit Card,Completed
+ORD-10010,2026-09-17,CUST-1162,27-Inch IPS Monitor,Electronics,1,249.00,249.00,West,Debit Card,Completed
+ORD-10501,2026-10-30,CUST-1109,Non-Slip Yoga Mat,Fitness & Outdoors,2,0.00,76.00,West,Debit Card,Completed
+ORD-10637,2026-10-01,CUST-1269,Noise-Dampening Desk Mat,Office Supplies,2,24.00,48.00,North,Debit Card,Completed
+ORD-10402,2026-09-22,CUST-1035,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,South,Credit Card,Completed
+ORD-10471,2026-08-20,CUST-1232,Portable SSD 1TB,Electronics,2,99.99,199.98,West,UPI,Completed
+ORD-10479,2026-11-09,CUST-1170,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,East,Debit Card,Returned
+ORD-10218,2026-10-15,CUST-1188,Merino Wool Crewneck Sweater,Apparel & Accessories,2,78.00,156.00,South,Credit Card,Completed
+ORD-10041,2026-11-23,CUST-1021,Adjustable Dumbbell Set,Fitness & Outdoors,2,149.00,298.00,East,Credit Card,Completed
+ORD-10067,2026-10-08,CUST-1173,Travel Weekender Duffel,Apparel & Accessories,1,85.00,85.00,West,Debit Card,Completed
+ORD-10108,2026-11-08,CUST-1226,27-Inch IPS Monitor,Electronics,1,249.00,249.00,North,Net Banking,Returned
+ORD-10601,2026-08-22,CUST-1196,Wireless Noise-Canceling Headphones,Electronics,4,129.99,519.96,South,Net Banking,Completed
+ORD-10577,2026-09-28,CUST-1086,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,North,Cash on Delivery,Completed
+ORD-10117,2026-10-01,CUST-1152,Non-Slip Yoga Mat,Fitness & Outdoors,1,38.00,38.00,West,Debit Card,Completed
+ORD-10703,2026-08-13,CUST-1005,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,South,UPI,Completed
+ORD-10073,2026-10-23,CUST-1062,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,South,Debit Card ,Completed
+ORD-10356,2026-09-15,CUST-1280,Merino Wool Crewneck Sweater,Apparel & Accessories,1,78.00,78.00,West,Credit Card,Completed
+ORD-10439,2026-11-04,CUST-1054,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,North,Credit Card,Completed
+ORD-10066,2026-10-22,CUST-1043,Adjustable Laptop Stand,Office Supplies,3,29.99,89.97,North,Credit Card,Completed
+ORD-10510,2026-09-10,CUST-1081,Stainless Steel Electric Kettle,Home & Kitchen,2,44.95,89.90,South,Credit Card,Completed
+ORD-10061,2026-09-10,CUST-1197,Adjustable Laptop Stand,Office Supplies,1,29.99,29.99,south,Debit Card,Completed
+ORD-10418,2026-10-13,CUST-1204,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,East,Net Banking,Completed
+ORD-10519,2026-10-30,CUST-1221,Premium Notebook Pack (3-Count),Office Supplies,3,18.50,,East,Debit Card,Cancelled
+ORD-10015,2026/11/09,CUST-1135,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,North,UPI,Completed
+ORD-10156,2026-08-30,CUST-1059,Adjustable Laptop Stand,Office Supplies,4,29.99,119.96,,UPI,Completed
+ORD-10364,2026-10-25,CUST-1021,Mechanical Keyboard,Electronics,1,89.00,89.00,East,Cash on Delivery,Completed
+ORD-10611,2026-10-24,,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,North,Debit Card,Completed
+ORD-10740,2026-11-28,CUST-1259,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,West,UPI,Completed
+ORD-10590,2026-11-01,CUST-1030,Polarized Sunglasses,Apparel & Accessories,2,49.50,99.00,East,Net Banking,Completed
+ORD-10268,2026-08-15,CUST-1214,USB-C Multiport Hub,Electronics,1,39.50,39.50,South,Net Banking,Completed
+ORD-10306,2026-09-20,CUST-1090,Premium Notebook Pack (3-Count),Office Supplies,2,18.50,37.00,West,Credit Card,Completed
+ORD-10746,2026-08-26,CUST-1187,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,South,Credit Card,Completed
+ORD-10227,2026-11-08,CUST-1136,Adjustable Laptop Stand,Office Supplies,4,29.99,119.96,North,Credit Card,Cancelled
+ORD-10419,2026-10-21,CUST-1145,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,South,Credit Card,Completed
+ORD-10072,2026-11-17,CUST-1102,Portable SSD 1TB,Electronics,3,99.99,299.97,North,upi,Completed
+ORD-10186,2026-10-09,CUST-1246,Adjustable Laptop Stand,Office Supplies,1,29.99,29.99,East,Debit Card,Completed
+ORD-10587,2026-09-16,CUST-1249,Wireless Noise-Canceling Headphones,Electronics,2,129.99,259.98,West,UPI,Completed
+ORD-10688,2026-10-10,CUST-1041,Portable SSD 1TB,Electronics,2,99.99,199.98,West,UPI,Completed
+ORD-10179,2026-08-10,CUST-1041,USB-C Multiport Hub,Electronics,3,39.50,118.50,South,UPI,Completed
+ORD-10246,2026-10-15,CUST-1259,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,South,Debit Card,Completed
+ORD-10009,2026-11-15,CUST-1113,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,North,Credit Card,Completed
+ORD-10548,2026-11-24,CUST-1118,Polarized Sunglasses,Apparel & Accessories,3,49.50,148.50,East,Net Banking,Completed
+ORD-10604,2026-09-10,CUST-1202,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,North,Debit Card,Completed
+ORD-10600,2026-10-26,CUST-1248,Portable SSD 1TB,Electronics,2,99.99,199.98,West,Credit Card,Completed
+ORD-10551,2026-09-11,CUST-1111,Travel Weekender Duffel,Apparel & Accessories,3,N/A,255.00,North,UPI,Completed
+ORD-10040,2026-09-10,CUST-1019,Merino Wool Crewneck Sweater,Apparel & Accessories,1,78.00,78.00,North,Debit Card,Cancelled
+ORD-10690,2026-10-23,CUST-1277,Polarized Sunglasses,Apparel & Accessories,2,49.50,99.00,West,Debit Card,Completed
+ORD-10236,2026-11-05,CUST-1254,Portable SSD 1TB,Electronics,5,99.99,499.95,West,Net Banking,Completed
+ORD-10214,2026-08-18,CUST-1202,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,South,Credit Card,Completed
+ORD-10059,2026-11-07,CUST-1231,USB-C Multiport Hub,Electronics,3,39.50,118.50,north,UPI,Completed
+ORD-10411,2026-08-19,CUST-1099,Adjustable Dumbbell Set,Fitness & Outdoors,3,149.00,447.00,North,Debit Card,Cancelled
+ORD-10388,2026-10-07,CUST-1215,Smart Fitness Tracker Band,Fitness & Outdoors,1,74.99,74.99,South,Debit Card,Completed
+ORD-10626,2026-09-23,CUST-1119,Adjustable Laptop Stand,Office Supplies,2,29.99,59.98,South,UPI,Completed
+ORD-10283,2026-11-05,CUST-1175,Noise-Dampening Desk Mat,Office Supplies,4,24.00,96.00,South,UPI,Completed
+ORD-10654,2026-09-29,CUST-1212,Insulated Stainless Water Bottle,Fitness & Outdoors,3,26.50,79.50,North,UPI,Completed
+ORD-10273,2026-10-22,CUST-1248,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,East,Credit Card,Completed
+ORD-10434,2026-09-29,CUST-1069,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,North,Cash on Delivery,Cancelled
+ORD-10270,2026-11-01,CUST-1087,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,West,Debit Card,Completed
+ORD-10558,2026-10-28,CUST-1108,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,West,Debit Card,Completed
+ORD-10509,2026-10-10,CUST-1004,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,North,Debit Card,Completed
+ORD-10627,2026-10-12,CUST-1241,Premium Notebook Pack (3-Count),Office Supplies,1,18.50,18.50,South,Debit Card,Completed
+ORD-10315,2026-10-24,CUST-1213,Standing Desk Converter,Office Supplies,1,159.00,159.00,North,Credit Card,Completed
+ORD-10287,2026-09-07,CUST-1096,Smart LED Desk Lamp,Home & Kitchen,2,32.00,64.00,South,Credit Card,Completed
+ORD-10700,2026-10-03,CUST-1162,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,South,Credit Card,Completed
+ORD-10635,2026-09-08,CUST-1212,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,East,UPI,Completed
+ORD-10532,2026-10-23,CUST-1208,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,East,Cash on Delivery,Completed
+ORD-10619,2026-08-19,CUST-1144,Mechanical Keyboard,Electronics,3,89.00,267.00,East,Credit Card,Completed
+ORD-10114,2026-09-20,CUST-1074,Portable SSD 1TB,Electronics,1,99.99,99.99,North,Credit Card,Completed
+ORD-10258,2026-11-09,CUST-1267,Mechanical Keyboard,Electronics,1,89.00,89.00,East,UPI,Completed
+ORD-10159,2026-10-20,CUST-1166,Non-Slip Yoga Mat,Fitness & Outdoors,1,38.00,38.00,North,Debit Card,Completed
+ORD-10224,2026-09-20,CUST-1057,27-Inch IPS Monitor,Electronics,1,249.00,249.00,North,UPI,Completed
+ORD-10105,2026-10-11,CUST-1077,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,East,Debit Card,Completed
+ORD-10648,2026-10-20,CUST-1067,Standing Desk Converter,Office Supplies,1,159.00,159.00,East,Debit Card,Completed
+ORD-10349,2026-08-27,CUST-1040,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,South,UPI,Completed
+ORD-10261,2026-09-26,CUST-1074,Water-Resistant Laptop Backpack,Apparel & Accessories,2,64.99,129.98,West,Debit Card,Completed
+ORD-10497,2026-10-01,CUST-1162,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,North,Credit Card,Completed
+ORD-10630,2026-09-21,CUST-1208,Travel Weekender Duffel,Apparel & Accessories,2,85.00,170.00,South,Cash on Delivery,Completed
+ORD-10289,2026-11-12,CUST-1125,Adjustable Laptop Stand,Office Supplies,2,29.99,59.98,North,Credit Card,Completed
+ORD-10211,2026-11-23,CUST-1067,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,South,Credit Card,Completed
+ORD-10014,26-10-2026,CUST-1275,Polarized Sunglasses,Apparel & Accessories,1,49.50,49.50,South,Debit Card,Returned
+ORD-10610,2026-09-05,CUST-1028,Ergonomic Wireless Mouse,Electronics,4,34.99,139.96,West,Net Banking,Completed
+ORD-10361,2026-11-06,CUST-1202,Premium Notebook Pack (3-Count),Office Supplies,1,18.50,18.50,North,Credit Card,Completed
+ORD-10099,2026-10-01,CUST-1256,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,South,Cash on Delivery,Completed
+ORD-10372,2026-10-21,CUST-1270,Ergonomic Wireless Mouse,Electronics,3,34.99,104.97,West,UPI,Completed
+ORD-10278,2026-08-31,CUST-1223,Premium Notebook Pack (3-Count),Office Supplies,2,18.50,37.00,West,Credit Card,Completed
+ORD-10696,2026-08-20,CUST-1044,Adjustable Dumbbell Set,Fitness & Outdoors,3,149.00,447.00,East,Debit Card,Completed
+ORD-10324,2026-10-23,CUST-1251,Portable SSD 1TB,Electronics,1,99.99,99.99,South,Debit Card,Completed
+ORD-10331,2026-10-21,CUST-1027,Espresso Coffee Maker,Home & Kitchen,2,179.50,359.00,East,Debit Card,Completed
+ORD-10172,2026-09-24,CUST-1230,USB-C Multiport Hub,Electronics,1,39.50,39.50,West,Debit Card,Completed
+ORD-10097,2026-09-28,CUST-1254,27-Inch IPS Monitor,Electronics,3,249.00,747.00,East,Debit Card,completed
+ORD-10188,2026-09-21,CUST-1098,Wireless Noise-Canceling Headphones,Electronics,3,129.99,389.97,South,Credit Card,Completed
+ORD-10199,2026-09-27,CUST-1178,Noise-Dampening Desk Mat,Office Supplies,2,24.00,48.00,West,Net Banking,Completed
+ORD-10527,2026-10-25,CUST-1083,Stainless Steel Electric Kettle,Home & Kitchen,3,44.95,134.85,West,Debit Card,Completed
+ORD-10079,2026-10-29,CUST-1244,Standing Desk Converter,Office Supplies,1,159.00,159.00,North,CREDIT CARD,Completed
+ORD-10299,2026-10-31,CUST-1185,Noise-Dampening Desk Mat,Office Supplies,2,24.00,48.00,West,Credit Card,Completed
+ORD-10749,2026-08-26,CUST-1191,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,West,Debit Card,Completed
+ORD-10050,2026-09-06,CUST-1154,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,East,Debit Card,Completed
+ORD-10365,2026-08-24,CUST-1154,USB-C Multiport Hub,Electronics,1,39.50,39.50,South,Debit Card,Completed
+ORD-10430,2026-10-30,CUST-1082,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,South,Debit Card,Completed
+ORD-10636,2026-10-08,CUST-1129,HEPA Air Purifier,Home & Kitchen,2,139.00,278.00,North,Credit Card,Completed
+ORD-10599,2026-10-01,CUST-1128,Mechanical Keyboard,Electronics,1,89.00,89.00,South,Cash on Delivery,Completed
+ORD-10055,2026-10-30,CUST-1234,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,east,Debit Card,Completed
+ORD-10616,2026-10-18,CUST-1046,Ergonomic Wireless Mouse,Electronics,5,34.99,174.95,East,UPI,Completed
+ORD-10089,2026-10-27,CUST-1107,Premium Notebook Pack (3-Count),Office Supplies,2,18.50,37.00,North,Credit Card,Completed
+ORD-10139,2026-10-25,CUST-1111,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,West,Debit Card,Completed
+ORD-10473,2026-09-27,CUST-1028,Mechanical Keyboard,Electronics,1,89.00,89.00,West,Net Banking,Completed
+ORD-10689,2026-10-13,CUST-1268,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,East,UPI,Completed
+ORD-10150,2026-10-10,CUST-1158,27-Inch IPS Monitor,Electronics,5,249.00,1245.00,North,Credit Card,Cancelled
+ORD-10060,2026-09-20,CUST-1226,Mechanical Keyboard,Electronics,1,89.00,89.00,south,Net Banking,Completed
+ORD-10698,2026-08-25,CUST-1238,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,West,Cash on Delivery,Completed
+ORD-10266,2026-10-09,CUST-1184,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,South,Credit Card,Returned
+ORD-10018,09-11-2026,CUST-1041,27-Inch IPS Monitor,Electronics,3,249.00,747.00,West,Debit Card,Completed
+ORD-10645,2026-10-02,CUST-1035,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,North,UPI,Completed
+ORD-10383,2026-11-15,CUST-1183,Ergonomic Wireless Mouse,Electronics,3,34.99,104.97,South,UPI,Completed
+ORD-10566,2026-11-01,CUST-1192,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,North,UPI,Completed
+ORD-10488,2026-10-28,CUST-1024,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,South,Credit Card,Completed
+ORD-10265,2026-10-28,CUST-1246,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,North,Credit Card,Completed
+ORD-10447,2026-10-21,CUST-1086,Portable SSD 1TB,Electronics,2,99.99,199.98,West,Net Banking,Completed
+ORD-10493,2026-10-05,CUST-1263,USB-C Multiport Hub,Electronics,1,39.50,39.50,West,Credit Card,Completed
+ORD-10371,2026-09-20,CUST-1152,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,North,Debit Card,Completed
+ORD-10069,2026-08-20,CUST-1127,Wireless Noise-Canceling Headphones,Electronics,2,129.99,259.98,North,Debit Card,Completed
+ORD-10505,2026-09-22,CUST-1120,USB-C Multiport Hub,Electronics,1,39.50,39.50,East,Debit Card,Cancelled
+ORD-10284,2026-09-23,CUST-1231,Espresso Coffee Maker,Home & Kitchen,2,179.50,359.00,South,Credit Card,Completed
+ORD-10123,2026-11-08,CUST-1059,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,West,Net Banking,Completed
+ORD-10030,2026-09-27,CUST-1026,Noise-Dampening Desk Mat,Office Supplies,4,24.00,96.00,South,Credit Card,Completed
+ORD-10251,2026-11-29,CUST-1196,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,East,UPI,Completed
+ORD-10504,2026-10-16,CUST-1075,Travel Weekender Duffel,Apparel & Accessories,4,85.00,340.00,North,UPI,Completed
+ORD-10184,2026-11-25,CUST-1130,Polarized Sunglasses,Apparel & Accessories,3,49.50,148.50,South,UPI,Completed
+ORD-10428,2026-11-29,CUST-1176,Smart LED Desk Lamp,Home & Kitchen,3,32.00,96.00,West,Credit Card,Completed
+ORD-10295,2026-11-16,CUST-1103,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,East,Credit Card,Completed
+ORD-10128,2026-10-23,CUST-1277,HEPA Air Purifier,Home & Kitchen,3,139.00,417.00,East,Net Banking,Completed
+ORD-10484,2026-09-17,CUST-1218,Merino Wool Crewneck Sweater,Apparel & Accessories,2,78.00,156.00,East,Cash on Delivery,Completed
+ORD-10308,2026-09-17,CUST-1143,Water-Resistant Laptop Backpack,Apparel & Accessories,2,64.99,129.98,East,Debit Card,Completed
+ORD-10269,2026-10-22,CUST-1173,27-Inch IPS Monitor,Electronics,5,249.00,1245.00,East,Debit Card,Completed
+ORD-10720,2026-08-16,CUST-1024,Portable SSD 1TB,Electronics,1,99.99,99.99,North,Credit Card,Completed
+ORD-10003,2026-10-21,CUST-1280,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,West,Credit Card,Completed
+ORD-10028,2026-08-07,CUST-1200,27-Inch IPS Monitor,Electronics,1,249.00,249.00,East,UPI,Completed
+ORD-10230,2026-11-02,CUST-1149,Portable SSD 1TB,Electronics,1,99.99,99.99,West,UPI,Completed
+ORD-10475,2026-10-23,CUST-1096,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,South,Debit Card,Completed
+ORD-10573,2026-09-15,CUST-1129,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,East,Credit Card,Completed
+ORD-10506,2026-11-09,CUST-1021,Non-Slip Yoga Mat,Fitness & Outdoors,1,38.00,38.00,West,UPI,Completed
+ORD-10744,2026-10-09,CUST-1001,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,East,Debit Card,Completed
+ORD-10310,2026-10-17,CUST-1179,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,West,UPI,Completed
+ORD-10044,2026-10-31,CUST-1056,Stainless Steel Electric Kettle,Home & Kitchen,3,44.95,134.85,North,Net Banking,Completed
+ORD-10642,2026-10-19,CUST-1107,USB-C Multiport Hub,Electronics,1,39.50,39.50,South,Credit Card,Completed
+ORD-10568,2026-10-24,CUST-1140,Portable SSD 1TB,Electronics,2,99.99,199.98,North,Credit Card,Completed
+ORD-10680,2026-09-29,CUST-1046,Noise-Dampening Desk Mat,Office Supplies,5,24.00,120.00,South,Credit Card,Completed
+ORD-10391,2026-09-29,CUST-1248,Standing Desk Converter,Office Supplies,4,159.00,636.00,North,Net Banking,Completed
+ORD-10191,2026-09-28,CUST-1041,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,East,Debit Card,Completed
+ORD-10205,2026-11-18,CUST-1266,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,East,Debit Card,Completed
+ORD-10141,2026-08-31,CUST-1222,Portable SSD 1TB,Electronics,1,99.99,99.99,North,Credit Card,Returned
+ORD-10582,2026-10-14,CUST-1166,Polarized Sunglasses,Apparel & Accessories,3,49.50,148.50,East,Net Banking,Completed
+ORD-10474,2026-09-18,CUST-1189,Merino Wool Crewneck Sweater,Apparel & Accessories,2,78.00,156.00,West,Credit Card,Completed
+ORD-10570,2026-09-10,CUST-1274,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,North,Debit Card,Completed
+ORD-10723,2026-09-06,CUST-1280,USB-C Multiport Hub,Electronics,2,39.50,79.00,East,Credit Card,Completed
+ORD-10614,2026-10-09,CUST-1005,Portable SSD 1TB,Electronics,1,99.99,99.99,West,UPI,Completed
+ORD-10280,2026-10-14,CUST-1017,Mechanical Keyboard,Electronics,1,89.00,89.00,North,Credit Card,Completed
+ORD-10420,2026-09-23,CUST-1153,Ergonomic Wireless Mouse,Electronics,2,34.99,69.98,West,Net Banking,Completed
+ORD-10007,2026-09-19,CUST-1052,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,South,Debit Card,Completed
+ORD-10091,2026-10-08,CUST-1120,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,South,UPI,cancelled
+ORD-10385,2026-09-27,CUST-1114,Ergonomic Mesh Office Chair,Office Supplies,4,219.00,876.00,North,UPI,Completed
+ORD-10068,2026-10-09,CUST-1277,Mechanical Keyboard,Electronics,1,89.00,89.00,North,Cash on Delivery,Completed
+ORD-10316,2026-09-25,CUST-1141,Mechanical Keyboard,Electronics,1,89.00,89.00,South,UPI,Completed
+ORD-10538,2026-10-25,CUST-1135,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,East,Credit Card,Completed
+ORD-10487,2026-10-04,CUST-1162,Portable SSD 1TB,Electronics,1,99.99,99.99,North,UPI,Completed
+ORD-10311,2026-10-19,,Premium Notebook Pack (3-Count),Office Supplies,1,18.50,18.50,South,Credit Card,Completed
+ORD-10213,2026-10-17,CUST-1161,USB-C Multiport Hub,Electronics,1,39.50,39.50,South,Debit Card,Completed
+ORD-10148,2026-10-18,CUST-1027,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,North,Debit Card,Completed
+ORD-10089,2026-10-27,CUST-1107,Premium Notebook Pack (3-Count),Office Supplies,2,18.50,37.00,North,Credit Card,Completed
+ORD-10602,2026-11-15,CUST-1062,Adjustable Dumbbell Set,Fitness & Outdoors,2,149.00,298.00,West,Cash on Delivery,Completed
+ORD-10671,2026-09-28,CUST-1250,27-Inch IPS Monitor,Electronics,1,249.00,249.00,South,Net Banking,Completed
+ORD-10425,2026-11-11,CUST-1046,USB-C Multiport Hub,Electronics,2,39.50,79.00,South,UPI,Completed
+ORD-10435,2026-10-04,CUST-1117,USB-C Multiport Hub,Electronics,1,39.50,39.50,North,Debit Card,Completed
+ORD-10168,2026-10-23,CUST-1270,Portable SSD 1TB,Electronics,1,99.99,99.99,South,Debit Card,Completed
+ORD-10735,2026-10-08,CUST-1199,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,East,Cash on Delivery,Completed
+ORD-10454,2026-09-19,CUST-1236,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,West,Debit Card,Completed
+ORD-10426,2026-09-22,CUST-1151,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,West,UPI,Cancelled
+ORD-10455,2026-10-11,CUST-1010,27-Inch IPS Monitor,Electronics,1,249.00,249.00,South,Net Banking,Completed
+ORD-10221,2026-11-03,CUST-1189,Stainless Steel Electric Kettle,Home & Kitchen,5,44.95,224.75,East,UPI,Completed
+ORD-10646,2026-10-13,CUST-1269,USB-C Multiport Hub,Electronics,2,39.50,79.00,North,UPI,Completed
+ORD-10575,2026-10-23,CUST-1160,Adjustable Dumbbell Set,Fitness & Outdoors,2,149.00,298.00,North,Cash on Delivery,Completed
+ORD-10647,2026-11-27,CUST-1248,Polarized Sunglasses,Apparel & Accessories,1,49.50,49.50,West,Credit Card,Completed
+ORD-10668,2026-09-30,CUST-1171,Water-Resistant Laptop Backpack,Apparel & Accessories,5,64.99,324.95,East,Debit Card,Completed
+ORD-10360,2026-10-20,CUST-1202,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,East,Credit Card,Completed
+ORD-10354,2026-08-28,CUST-1239,Non-Slip Yoga Mat,Fitness & Outdoors,1,38.00,38.00,East,Credit Card,Completed
+ORD-10731,2026-10-07,CUST-1172,Standing Desk Converter,Office Supplies,1,159.00,159.00,East,Cash on Delivery,Completed
+ORD-10013,2026/10/18,CUST-1198,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,West,Net Banking,Completed
+ORD-10701,2026-10-19,CUST-1140,Espresso Coffee Maker,Home & Kitchen,3,179.50,538.50,North,UPI,Completed
+ORD-10396,2026-10-03,CUST-1190,Non-Slip Yoga Mat,Fitness & Outdoors,1,38.00,38.00,North,Debit Card,Completed
+ORD-10722,2026-10-19,CUST-1033,Travel Weekender Duffel,Apparel & Accessories,1,85.00,85.00,West,UPI,Completed
+ORD-10438,2026-09-10,CUST-1005,Stainless Steel Electric Kettle,Home & Kitchen,2,44.95,89.90,North,UPI,Completed
+ORD-10702,2026-10-23,CUST-1124,Merino Wool Crewneck Sweater,Apparel & Accessories,1,78.00,78.00,East,Cash on Delivery,Completed
+ORD-10408,2026-11-23,CUST-1117,Portable SSD 1TB,Electronics,1,99.99,99.99,West,Credit Card,Completed
+ORD-10370,2026-09-13,CUST-1110,Non-Slip Yoga Mat,Fitness & Outdoors,1,38.00,38.00,West,Credit Card,Completed
+ORD-10058,2026-10-18,CUST-1227,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,WEST ,Debit Card,Completed
+ORD-10524,2026-10-29,CUST-1212,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,South,Debit Card,Completed
+ORD-10620,2026-11-20,CUST-1117,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,West,Cash on Delivery,Completed
+ORD-10618,2026-09-26,CUST-1257,Wireless Noise-Canceling Headphones,Electronics,2,129.99,259.98,West,Net Banking,Completed
+ORD-10326,2026-10-17,CUST-1048,Travel Weekender Duffel,Apparel & Accessories,2,85.00,170.00,East,Net Banking,Completed
+ORD-10503,2026-08-13,CUST-1123,Merino Wool Crewneck Sweater,Apparel & Accessories,2,78.00,156.00,North,Credit Card,Completed
+ORD-10656,2026-09-24,CUST-1016,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,West,UPI,Completed
+ORD-10404,2026-11-17,CUST-1055,Ergonomic Mesh Office Chair,Office Supplies,3,219.00,657.00,West,Net Banking,Cancelled
+ORD-10525,2026-09-26,CUST-1177,Travel Weekender Duffel,Apparel & Accessories,2,85.00,170.00,West,UPI,Completed
+ORD-10090,2026-08-08,CUST-1231,Standing Desk Converter,Office Supplies,1,159.00,159.00,North,UPI,Completed
+ORD-10721,2026-11-01,CUST-1234,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,West,Credit Card,Completed
+ORD-10552,2026-10-01,CUST-1132,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,West,Cash on Delivery,Completed
+ORD-10086,2026-08-28,CUST-1252,Portable SSD 1TB,Electronics,2,99.99,199.98,North,Net Banking,Cancelled
+ORD-10024,2026-10-06,CUST-1240,Insulated Stainless Water Bottle,Fitness & Outdoors,2,26.50,53.00,West,Credit Card,Completed
+ORD-10201,2026-08-19,CUST-1189,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,West,Credit Card,Completed
+ORD-10285,2026-10-02,CUST-1152,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,North,UPI,Completed
+ORD-10228,2026-11-25,CUST-1148,Standing Desk Converter,Office Supplies,1,159.00,159.00,South,Cash on Delivery,Completed
+ORD-10540,2026-10-11,CUST-1103,USB-C Multiport Hub,Electronics,3,39.50,118.50,North,Credit Card,Completed
+ORD-10598,2026-11-03,CUST-1262,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,North,Credit Card,Completed
+ORD-10200,2026-11-15,CUST-1090,Merino Wool Crewneck Sweater,Apparel & Accessories,1,78.00,78.00,North,Credit Card,Completed
+ORD-10657,2026-10-18,CUST-1158,Premium Notebook Pack (3-Count),Office Supplies,2,18.50,37.00,North,Credit Card,Cancelled
+ORD-10623,2026-11-13,CUST-1163,Ergonomic Wireless Mouse,Electronics,4,34.99,139.96,North,Credit Card,Cancelled
+ORD-10057,2026-10-09,CUST-1128,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,west,UPI,Returned
+ORD-10049,2026-10-14,CUST-1101,Stainless Steel Electric Kettle,Home & Kitchen,4,44.95,179.80,West,UPI,Completed
+ORD-10095,2026-11-19,CUST-1138,Adjustable Laptop Stand,Office Supplies,1,29.99,29.99,East,Cash on Delivery,completed
+ORD-10366,2026-09-21,CUST-1237,USB-C Multiport Hub,Electronics,1,39.50,39.50,North,,Completed
+ORD-10457,2026-11-03,CUST-1233,Smart LED Desk Lamp,Home & Kitchen,2,32.00,64.00,East,Debit Card,Completed
+ORD-10226,2026-10-10,CUST-1193,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,South,Debit Card,Completed
+ORD-10633,2026-11-09,CUST-1147,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,West,UPI,Cancelled
+ORD-10412,2026-10-25,CUST-1141,Non-Stick Cookware Set,Home & Kitchen,1,119.00,119.00,East,Credit Card,Completed
+ORD-10694,2026-10-19,CUST-1141,Water-Resistant Laptop Backpack,Apparel & Accessories,2,64.99,129.98,East,Cash on Delivery,Completed
+ORD-10316,2026-09-25,CUST-1141,Mechanical Keyboard,Electronics,1,89.00,89.00,South,UPI,Completed
+ORD-10717,2026-10-03,CUST-1277,Standing Desk Converter,Office Supplies,2,159.00,318.00,West,Debit Card,Returned
+ORD-10565,2026-10-14,CUST-1252,Smart Fitness Tracker Band,Fitness & Outdoors,1,74.99,74.99,East,UPI,Completed
+ORD-10143,N/A,CUST-1260,Portable SSD 1TB,Electronics,1,99.99,99.99,West,Credit Card,Completed
+ORD-10042,2026-11-08,CUST-1080,Adjustable Dumbbell Set,Fitness & Outdoors,3,149.00,447.00,West,Net Banking,Cancelled
+ORD-10491,2026-11-01,CUST-1192,Insulated Stainless Water Bottle,Fitness & Outdoors,2,26.50,53.00,East,Credit Card,Completed
+ORD-10116,2026-10-24,CUST-1234,Merino Wool Crewneck Sweater,Apparel & Accessories,5,78.00,,West,Credit Card,Completed
+ORD-10347,2026-10-25,CUST-1006,Mechanical Keyboard,Electronics,2,89.00,178.00,East,UPI,Completed
+ORD-10453,2026-10-28,CUST-1165,Mechanical Keyboard,Electronics,1,89.00,89.00,North,UPI,Completed
+ORD-10579,2026-11-22,CUST-1031,Portable SSD 1TB,Electronics,1,99.99,99.99,South,Credit Card,Completed
+ORD-10151,2026-10-30,CUST-1131,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,East,Credit Card,Completed
+ORD-10588,2026-10-25,CUST-1132,USB-C Multiport Hub,Electronics,2,39.50,79.00,North,Cash on Delivery,Completed
+ORD-10297,2026-10-23,CUST-1072,Adjustable Laptop Stand,Office Supplies,1,29.99,29.99,North,Debit Card,Completed
+ORD-10486,2026-09-13,CUST-1129,Noise-Dampening Desk Mat,Office Supplies,3,24.00,72.00,West,Debit Card,Completed
+ORD-10303,2026-08-18,CUST-1054,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,West,Credit Card,Completed
+ORD-10663,2026-10-29,CUST-1108,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,South,UPI,Completed
+ORD-10340,2026-09-20,CUST-1037,Ergonomic Mesh Office Chair,Office Supplies,5,219.00,1095.00,West,Credit Card,Completed
+ORD-10520,2026-10-10,CUST-1196,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,North,Debit Card,Completed
+ORD-10560,2026-10-03,CUST-1118,Mechanical Keyboard,Electronics,1,89.00,89.00,North,Debit Card,Completed
+ORD-10005,2026-11-06,CUST-1136,Travel Weekender Duffel,Apparel & Accessories,2,85.00,170.00,West,Debit Card,Completed
+ORD-10160,2026-09-23,CUST-1029,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,South,Credit Card,Completed
+ORD-10328,2026-10-16,CUST-1249,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,East,Net Banking,Completed
+ORD-10470,2026-10-31,CUST-1147,Adjustable Laptop Stand,Office Supplies,3,29.99,89.97,East,Credit Card,Completed
+ORD-10149,2026-10-18,CUST-1213,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,South,Credit Card,Completed
+ORD-10512,2026-10-18,CUST-1069,Ergonomic Mesh Office Chair,Office Supplies,3,219.00,657.00,North,Credit Card,Cancelled
+ORD-10415,2026-09-18,CUST-1116,Premium Notebook Pack (3-Count),Office Supplies,2,18.50,37.00,South,Net Banking,Returned
+ORD-10026,2026-11-08,CUST-1039,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,East,Debit Card,Completed
+ORD-10125,2026-10-23,CUST-1196,Polarized Sunglasses,Apparel & Accessories,1,49.50,49.50,North,Credit Card,Cancelled
+ORD-10309,2026-09-15,CUST-1059,27-Inch IPS Monitor,Electronics,2,249.00,498.00,East,UPI,Completed
+ORD-10547,2026-10-11,CUST-1108,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,South,Debit Card,Completed
+ORD-10167,2026-10-22,CUST-1067,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,South,UPI,Completed
+ORD-10553,2026-10-16,CUST-1276,Mechanical Keyboard,Electronics,1,89.00,89.00,East,Debit Card,Completed
+ORD-10460,2026-10-19,CUST-1097,27-Inch IPS Monitor,Electronics,1,249.00,249.00,West,Credit Card,Completed
+ORD-10382,2026-10-27,CUST-1224,Travel Weekender Duffel,Apparel & Accessories,2,85.00,170.00,North,Cash on Delivery,Completed
+ORD-10733,2026-09-16,CUST-1167,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,North,UPI,Completed
+ORD-10353,2026-10-02,CUST-1258,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,West,Cash on Delivery,Returned
+ORD-10715,2026-09-13,CUST-1021,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,South,Credit Card,Completed
+ORD-10750,2026-11-04,CUST-1150,Espresso Coffee Maker,Home & Kitchen,3,179.50,538.50,West,Net Banking,Cancelled
+ORD-10036,,CUST-1154,Insulated Stainless Water Bottle,Fitness & Outdoors,4,26.50,106.00,North,Credit Card,Completed
+ORD-10576,2026-09-21,CUST-1153,Wireless Noise-Canceling Headphones,Electronics,3,129.99,389.97,North,Credit Card,Completed
+ORD-10211,2026-11-23,CUST-1067,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,South,Credit Card,Completed
+ORD-10189,2026-11-10,CUST-1226,Smart Fitness Tracker Band,Fitness & Outdoors,1,74.99,74.99,North,UPI,Completed
+ORD-10379,2026-10-13,CUST-1001,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,North,UPI,Cancelled
+ORD-10739,2026-09-28,CUST-1114,Adjustable Dumbbell Set,Fitness & Outdoors,4,149.00,596.00,West,Debit Card,Completed
+ORD-10452,2026-11-04,CUST-1028,USB-C Multiport Hub,Electronics,1,39.50,39.50,South,Debit Card,Completed
+ORD-10130,2026-11-25,CUST-1189,Premium Notebook Pack (3-Count),Office Supplies,1,18.50,18.50,North,Cash on Delivery,Cancelled
+ORD-10589,2026-10-11,CUST-1041,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,East,Net Banking,Completed
+ORD-10325,2026-11-09,CUST-1048,Espresso Coffee Maker,Home & Kitchen,2,179.50,359.00,West,Debit Card,Completed
+ORD-10043,2026-08-18,CUST-1171,Travel Weekender Duffel,Apparel & Accessories,3,85.00,255.00,West,Net Banking,Completed
+ORD-10120,2026-09-08,CUST-1050,Insulated Stainless Water Bottle,Fitness & Outdoors,1,26.50,26.50,South,UPI,Completed
+ORD-10244,2026-10-08,CUST-1192,Smart LED Desk Lamp,Home & Kitchen,4,32.00,128.00,East,Net Banking,Completed
+ORD-10166,2026-11-21,CUST-1077,Smart LED Desk Lamp,Home & Kitchen,2,32.00,64.00,West,Credit Card,Completed
+ORD-10158,2026-09-13,CUST-1253,Smart LED Desk Lamp,Home & Kitchen,2,32.00,64.00,South,Cash on Delivery,Completed
+ORD-10683,2026-09-08,CUST-1197,Polarized Sunglasses,Apparel & Accessories,3,49.50,148.50,North,Cash on Delivery,Completed
+ORD-10710,2026-10-26,CUST-1053,Wireless Noise-Canceling Headphones,Electronics,2,129.99,259.98,North,Debit Card,Cancelled
+ORD-10180,2026-09-04,CUST-1148,Wireless Noise-Canceling Headphones,Electronics,1,129.99,129.99,South,UPI,Completed
+ORD-10187,2026-08-23,CUST-1103,Non-Slip Yoga Mat,Fitness & Outdoors,4,38.00,152.00,South,Cash on Delivery,Completed
+ORD-10293,2026-10-18,CUST-1154,HEPA Air Purifier,Home & Kitchen,1,139.00,139.00,North,Debit Card,Completed
+ORD-10549,2026-11-01,CUST-1077,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,South,Cash on Delivery,Completed
+ORD-10165,2026-10-20,CUST-1172,Wireless Noise-Canceling Headphones,Electronics,2,129.99,259.98,South,Credit Card,Completed
+ORD-10634,2026-10-09,CUST-1232,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,East,Cash on Delivery,Completed
+ORD-10171,2026-09-14,CUST-1085,Water-Resistant Laptop Backpack,Apparel & Accessories,1,64.99,64.99,East,Credit Card,Completed
+ORD-10467,2026-09-30,CUST-1068,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,East,Credit Card,Completed
+ORD-10292,2026-11-05,CUST-1195,Polarized Sunglasses,Apparel & Accessories,1,49.50,49.50,South,Net Banking,Completed
+ORD-10362,2026-10-31,CUST-1056,USB-C Multiport Hub,Electronics,1,39.50,39.50,South,Credit Card,Completed
+ORD-10152,2026-10-25,CUST-1257,Premium Notebook Pack (3-Count),Office Supplies,1,18.50,18.50,West,Credit Card,Completed
+ORD-10049,2026-10-14,CUST-1101,Stainless Steel Electric Kettle,Home & Kitchen,4,44.95,179.80,West,UPI,Completed
+ORD-10296,2026-11-17,CUST-1108,Espresso Coffee Maker,Home & Kitchen,3,179.50,538.50,North,Net Banking,Completed
+ORD-10381,2026-11-07,CUST-1038,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,South,Credit Card,Returned
+ORD-10496,2026-11-11,CUST-1163,Espresso Coffee Maker,Home & Kitchen,2,179.50,359.00,South,UPI,Completed
+ORD-10233,2026-10-30,CUST-1003,Adjustable Dumbbell Set,Fitness & Outdoors,1,149.00,149.00,West,Net Banking,Completed
+ORD-10267,2026-10-09,CUST-1164,Non-Slip Yoga Mat,Fitness & Outdoors,1,38.00,38.00,North,Net Banking,Completed
+ORD-10176,2026-11-18,CUST-1114,Polarized Sunglasses,Apparel & Accessories,4,49.50,198.00,South,Debit Card,Completed
+ORD-10314,2026-11-07,CUST-1005,HEPA Air Purifier,Home & Kitchen,3,139.00,417.00,West,Debit Card,Completed
+ORD-10136,2026-09-18,CUST-1023,Polarized Sunglasses,Apparel & Accessories,1,49.50,49.50,West,Credit Card,Completed
+ORD-10581,2026-09-21,CUST-1021,Non-Stick Cookware Set,Home & Kitchen,2,119.00,238.00,South,Debit Card,Completed
+ORD-10312,2026-10-12,CUST-1215,Noise-Dampening Desk Mat,Office Supplies,1,24.00,24.00,North,UPI,Completed
+ORD-10469,2026-10-06,CUST-1007,Ergonomic Mesh Office Chair,Office Supplies,1,219.00,219.00,North,Credit Card,Completed
+ORD-10456,2026-11-21,,Adjustable Dumbbell Set,Fitness & Outdoors,2,149.00,298.00,South,Credit Card,Completed
+ORD-10562,2026-10-15,CUST-1070,Adjustable Dumbbell Set,Fitness & Outdoors,2,149.00,298.00,South,UPI,Cancelled
+ORD-10543,2026-10-16,CUST-1141,Smart LED Desk Lamp,Home & Kitchen,1,32.00,32.00,North,UPI,Completed
+ORD-10714,2026-10-20,CUST-1047,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,South,UPI,Completed
+ORD-10682,2026-09-19,CUST-1202,Standing Desk Converter,Office Supplies,1,159.00,159.00,South,Credit Card,Completed
+ORD-10608,2026-09-27,CUST-1013,Merino Wool Crewneck Sweater,Apparel & Accessories,5,78.00,390.00,East,Cash on Delivery,Completed
+ORD-10498,2026-10-07,CUST-1185,Portable SSD 1TB,Electronics,1,99.99,99.99,South,Debit Card,Completed
+ORD-10335,2026-11-29,CUST-1074,Ergonomic Wireless Mouse,Electronics,1,34.99,34.99,East,Debit Card,Completed
+ORD-10662,2026-08-23,CUST-1045,Stainless Steel Electric Kettle,Home & Kitchen,1,44.95,44.95,East,UPI,Completed
+ORD-10672,2026-09-30,CUST-1066,Non-Stick Cookware Set,Home & Kitchen,3,119.00,357.00,East,Credit Card,Completed
+ORD-10352,2026-10-26,CUST-1215,USB-C Multiport Hub,Electronics,1,39.50,39.50,East,Credit Card,Completed
+ORD-10593,2026-10-08,CUST-1219,Adjustable Dumbbell Set,Fitness & Outdoors,3,149.00,447.00,South,Debit Card,Completed
+ORD-10422,2026-10-03,CUST-1019,Noise-Dampening Desk Mat,Office Supplies,3,24.00,72.00,South,UPI,Completed
+ORD-10344,2026-08-30,CUST-1105,Adjustable Dumbbell Set,Fitness & Outdoors,2,149.00,298.00,South,UPI,Completed
+ORD-10661,2026-11-29,CUST-1106,Travel Weekender Duffel,Apparel & Accessories,1,85.00,85.00,West,Credit Card,Completed
+ORD-10533,2026-10-26,CUST-1179,Espresso Coffee Maker,Home & Kitchen,1,179.50,179.50,West,Debit Card,Completed
+ORD-10238,2026-11-17,CUST-1259,HEPA Air Purifier,Home & Kitchen,3,139.00,417.00,South,UPI,Completed
+ORD-10023,2026-10-16,CUST-1243,27-Inch IPS Monitor,Electronics,3,249.00,747.00,North,Credit Card,Completed
+ORD-10065,2026-10-04,CUST-1085,Merino Wool Crewneck Sweater,Apparel & Accessories,5,78.00,390.00,South,Cash on Delivery,Completed
+ORD-10194,2026-08-21,CUST-1035,Portable SSD 1TB,Electronics,1,99.99,99.99,South,UPI,Completed
