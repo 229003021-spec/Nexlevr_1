@@ -7,14 +7,24 @@ __pycache__/
 venv/
 env/
 
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
 # IDE and OS files
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 
-# Testing and temporary outputs
+# Testing, logs, and generated report artifacts
 .pytest_cache/
 .coverage
 htmlcov/
+logs/
 *.log
+reports/pdf/*.pdf
+reports/csv/*.csv
+site/

@@ -1,0 +1,148 @@
+name: Automated Weekly Business Report Pipeline
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    # Runs every Monday at 02:30 UTC -> 08:00 AM IST (UTC+05:30)
+    - cron: "30 2 * * 1"
+  workflow_dispatch:
+    inputs:
+      week_start:
+        description: "Optional reporting week Monday date (YYYY-MM-DD)"
+        required: false
+        default: ""
+        type: string
+      reporting_date:
+        description: "Optional any date within target reporting week (YYYY-MM-DD)"
+        required: false
+        default: ""
+        type: string
+      force_regenerate:
+        description: "Force new versioned report even if one already exists"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  weekly-report:
+    name: Run Weekly Reporting Pipeline
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run automated test suite
+        run: pytest -v
+
+      - name: Run weekly reporting pipeline & build live dashboard site
+        env:
+          INPUT_WEEK_START: ${{ github.event.inputs.week_start }}
+          INPUT_REPORTING_DATE: ${{ github.event.inputs.reporting_date }}
+          INPUT_FORCE: ${{ github.event.inputs.force_regenerate }}
+          NEXLEVR_DATA_URL: ${{ vars.NEXLEVR_DATA_URL }}
+        run: |
+          python - <<'EOF'
+          import os
+          import subprocess
+          import sys
+
+          cmd = [sys.executable, "scripts/run_weekly_pipeline.py", "--build-site"]
+          week_start = os.environ.get("INPUT_WEEK_START", "").strip()
+          reporting_date = os.environ.get("INPUT_REPORTING_DATE", "").strip()
+          force = os.environ.get("INPUT_FORCE", "").strip().lower() == "true"
+
+          if week_start:
+              cmd.extend(["--week-start", week_start])
+          if reporting_date:
+              cmd.extend(["--reporting-date", reporting_date])
+          if force:
+              cmd.append("--force")
+
+          raise SystemExit(subprocess.call(cmd))
+          EOF
+
+      - name: Verify generated PDF, CSV reports, and GitHub Pages site
+        run: |
+          python - <<'EOF'
+          from pathlib import Path
+
+          pdfs = list(Path("reports/pdf").glob("weekly_report_*.pdf"))
+          csvs = list(Path("reports/csv").glob("weekly_*.csv"))
+          site_index = Path("site/index.html")
+          assert pdfs, "No PDF report was generated in reports/pdf/"
+          assert len(csvs) >= 3, f"Expected weekly CSV exports in reports/csv/, found {len(csvs)}"
+          assert site_index.exists() and site_index.stat().st_size > 0, "site/index.html was not generated"
+          for file_path in pdfs + csvs:
+              assert file_path.stat().st_size > 0, f"Generated file is empty: {file_path}"
+          print(f"Verified {len(pdfs)} PDF report(s), {len(csvs)} CSV export(s), and {site_index}.")
+          EOF
+
+      - name: Publish workflow summary
+        if: always()
+        run: |
+          {
+            echo "## NEXLEVR Weekly Reporting Pipeline Status"
+            echo ""
+            echo "- **Trigger:** \`${{ github.event_name }}\`"
+            echo "- **Run Time (UTC):** $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
+            echo ""
+            echo "### Generated Reports"
+            ls -lh reports/pdf/*.pdf reports/csv/*.csv 2>/dev/null || echo "No report files found."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload weekly reports and logs as artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nexlevr-weekly-reports-${{ github.run_number }}
+          path: |
+            reports/pdf/*.pdf
+            reports/csv/*.csv
+            logs/weekly_pipeline.log
+          retention-days: 90
+          if-no-files-found: warn
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "site"
+
+  deploy-pages:
+    name: Deploy Weekly Dashboard to GitHub Pages
+    needs: weekly-report
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

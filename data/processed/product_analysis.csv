@@ -1,0 +1,26 @@
+product_name,product_category,gross_orders,average_unit_price,completed_orders,quantity_sold,total_revenue,cancelled_orders,returned_orders,revenue_share_pct,return_rate_pct
+27-Inch IPS Monitor,Electronics,34,249.0,29,56,13944.0,2,3,11.86,8.82
+Wireless Noise-Canceling Headphones,Electronics,41,129.99,37,75,9749.25,3,2,8.29,4.88
+Wireless Noise-Canceling Headphones,Home & Kitchen,1,129.99,37,75,9749.25,3,2,8.29,200.0
+Ergonomic Mesh Office Chair,Office Supplies,28,219.0,22,44,9636.0,3,3,8.2,10.71
+Non-Stick Cookware Set,Home & Kitchen,45,119.0,40,72,8568.0,3,2,7.29,4.44
+HEPA Air Purifier,Home & Kitchen,30,139.0,30,58,8062.0,0,0,6.86,0.0
+Espresso Coffee Maker,Home & Kitchen,32,179.5,26,39,7000.5,4,2,5.95,6.25
+Standing Desk Converter,Office Supplies,22,159.0,20,38,6042.0,1,1,5.14,4.55
+Portable SSD 1TB,Electronics,42,99.99,35,56,5599.44,4,3,4.76,7.14
+Adjustable Dumbbell Set,Fitness & Outdoors,27,149.0,22,36,5364.0,5,0,4.56,0.0
+Mechanical Keyboard,Electronics,31,89.0,30,44,3916.0,0,1,3.33,3.23
+Merino Wool Crewneck Sweater,Apparel & Accessories,24,78.0,22,46,3588.0,2,0,3.05,0.0
+Travel Weekender Duffel,Apparel & Accessories,22,85.0,22,42,3570.0,0,0,3.04,0.0
+Water-Resistant Laptop Backpack,Apparel & Accessories,30,64.99,26,53,3444.47,3,1,2.93,3.33
+Smart Fitness Tracker Band,Fitness & Outdoors,22,74.99,20,39,2924.61,2,0,2.49,0.0
+Stainless Steel Electric Kettle,Home & Kitchen,39,44.95,33,64,2876.8,4,2,2.45,5.13
+USB-C Multiport Hub,Electronics,40,39.5,38,62,2449.0,2,0,2.08,0.0
+Polarized Sunglasses,Apparel & Accessories,25,49.5,22,44,2178.0,2,1,1.85,4.0
+Ergonomic Wireless Mouse,Electronics,40,34.99,34,61,2134.39,5,1,1.82,2.5
+Noise-Dampening Desk Mat,Office Supplies,37,24.0,35,67,1608.0,0,2,1.37,5.41
+Smart LED Desk Lamp,Home & Kitchen,33,32.0,30,50,1600.0,2,1,1.36,3.03
+Adjustable Laptop Stand,Office Supplies,28,29.99,26,44,1319.56,1,1,1.12,3.57
+Non-Slip Yoga Mat,Fitness & Outdoors,16,38.0,14,22,836.0,2,0,0.71,0.0
+Insulated Stainless Water Bottle,Fitness & Outdoors,26,26.5,21,29,768.5,2,3,0.65,11.54
+Premium Notebook Pack (3-Count),Office Supplies,25,18.5,19,35,647.5,4,2,0.55,8.0
