@@ -38,6 +38,8 @@ jobs:
   weekly-report:
     name: Run Weekly Reporting Pipeline
     runs-on: ubuntu-latest
+    outputs:
+      pages_ready: ${{ steps.pages.outcome == 'success' }}
 
     steps:
       - name: Checkout repository
@@ -126,11 +128,12 @@ jobs:
           if-no-files-found: warn
 
       - name: Configure GitHub Pages
+        id: pages
+        continue-on-error: true
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Upload GitHub Pages artifact
+        if: steps.pages.outcome == 'success'
         uses: actions/upload-pages-artifact@v3
         with:
           path: "site"
@@ -138,6 +141,7 @@ jobs:
   deploy-pages:
     name: Deploy Weekly Dashboard to GitHub Pages
     needs: weekly-report
+    if: needs.weekly-report.outputs.pages_ready == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
